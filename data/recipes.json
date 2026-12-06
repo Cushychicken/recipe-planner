@@ -158,8 +158,115 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "campanelle pasta or other short pasta",
+        "quantity": "12",
+        "unit": "oz",
+        "category": "Bread and grains",
+        "source_text": "12 ounces campanelle pasta or other short pasta"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "5",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "5 tablespoons extra-virgin olive oil, divided"
+      },
+      {
+        "item": "shelled unsalted pistachios",
+        "quantity": "1/3",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "⅓ cup shelled unsalted pistachios, roughly chopped"
+      },
+      {
+        "item": "small cauliflower head",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 small cauliflower head (about 2½ pounds), cored and cut into 1-inch florets"
+      },
+      {
+        "item": "garlic",
+        "quantity": "8",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "8 medium garlic cloves, minced"
+      },
+      {
+        "item": "oil-packed anchovy fillets (plus 2 tbsp oil)",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Canned goods",
+        "source_text": "2 tablespoons minced anchovy fillets, plus 2 tablespoons anchovy oil"
+      },
+      {
+        "item": "fresh rosemary",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "2 teaspoons fresh rosemary, minced"
+      },
+      {
+        "item": "red pepper flakes",
+        "quantity": "1/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "½ teaspoon red pepper flakes"
+      },
+      {
+        "item": "salted butter",
+        "quantity": "4",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "4 tablespoons (½ stick) salted butter, divided"
+      },
+      {
+        "item": "lemons (zest and juice)",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 tablespoon grated lemon zest, plus 2 tablespoons lemon juice"
+      },
+      {
+        "item": "lightly packed fresh flat-leaf parsley",
+        "quantity": "3/4",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "¾ cup lightly packed fresh flat-leaf parsley, roughly chopped"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0484.HEIC). Unverified: check these against the book before enabling shopping: serving count; pistachios; red pepper flakes; parsley.",
+    "source_title": "Pasta with Seared Cauliflower and Garlic",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "12 ounces campanelle pasta or other short pasta",
+      "Kosher salt and ground black pepper",
+      "5 tablespoons extra-virgin olive oil, divided",
+      "⅓ cup shelled unsalted pistachios, roughly chopped",
+      "1 small cauliflower head (about 2½ pounds), cored and cut into 1-inch florets",
+      "8 medium garlic cloves, minced",
+      "2 tablespoons minced anchovy fillets, plus 2 tablespoons anchovy oil",
+      "2 teaspoons fresh rosemary, minced",
+      "½ teaspoon red pepper flakes",
+      "4 tablespoons (½ stick) salted butter, divided",
+      "1 tablespoon grated lemon zest, plus 2 tablespoons lemon juice",
+      "¾ cup lightly packed fresh flat-leaf parsley, roughly chopped"
+    ],
+    "needs_check": [
+      "serving count",
+      "pistachios",
+      "red pepper flakes",
+      "parsley"
+    ]
   },
   {
     "id": "sausage-pepper-subs-ci",
@@ -170,8 +277,89 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "vegetable oil",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon vegetable oil"
+      },
+      {
+        "item": "hot or sweet Italian sausage",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1½ pounds hot or sweet Italian sausage (8 sausages)"
+      },
+      {
+        "item": "red or green bell peppers",
+        "quantity": "3",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "3 red or green bell peppers, stemmed, seeded, and cut into ¼-inch-wide strips"
+      },
+      {
+        "item": "large onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 large onion, halved and sliced thin"
+      },
+      {
+        "item": "tomato paste",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Canned goods",
+        "source_text": "1 tablespoon tomato paste"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon Worcestershire sauce"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh oregano or 1 teaspoon dried"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 garlic cloves, minced"
+      },
+      {
+        "item": "Italian sub rolls (8-inch)",
+        "quantity": "4",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "4 (8-inch) Italian sub rolls, split lengthwise"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0476.HEIC). Unverified: check these against the book before enabling shopping: sausage weight (1¼ or 1½ lb; 8 sausages either way); pepper strip width.",
+    "source_title": "Italian-Style Sausage and Pepper Subs",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "1 tablespoon vegetable oil",
+      "1½ pounds hot or sweet Italian sausage (8 sausages)",
+      "3 red or green bell peppers, stemmed, seeded, and cut into ¼-inch-wide strips",
+      "1 large onion, halved and sliced thin",
+      "1 tablespoon tomato paste",
+      "1 tablespoon Worcestershire sauce",
+      "1 tablespoon minced fresh oregano or 1 teaspoon dried",
+      "2 garlic cloves, minced",
+      "4 (8-inch) Italian sub rolls, split lengthwise"
+    ],
+    "needs_check": [
+      "sausage weight (1¼ or 1½ lb; 8 sausages either way)",
+      "pepper strip width"
+    ]
   },
   {
     "id": "crisp-gnocchi-w-feta-spinach-nyt",
@@ -382,13 +570,123 @@
     "id": "steak-tips-w-mushroom-gravy-ci",
     "name": "Steak Tips w/ Mushroom Gravy",
     "source": "CI",
-    "page": 59,
+    "page": 54,
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients_verified": true,
+    "ingredients": [
+      {
+        "item": "sirloin steak tips",
+        "quantity": "2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "2 pounds sirloin steak tips, trimmed and cut into 1½-inch pieces"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "¼ cup vegetable oil"
+      },
+      {
+        "item": "white mushrooms",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1 pound white mushrooms, trimmed and sliced ¼ inch thick"
+      },
+      {
+        "item": "large onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 large onion, halved and sliced thin"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 garlic cloves, minced"
+      },
+      {
+        "item": "tomato paste",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Canned goods",
+        "source_text": "2 teaspoons tomato paste"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "1 teaspoon minced fresh thyme or ¼ teaspoon dried"
+      },
+      {
+        "item": "all-purpose flour",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Bread and grains",
+        "source_text": "3 tablespoons all-purpose flour"
+      },
+      {
+        "item": "beef broth",
+        "quantity": "7/4",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "1¾ cups beef broth"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon Worcestershire sauce"
+      },
+      {
+        "item": "fresh parsley",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon chopped fresh parsley"
+      },
+      {
+        "item": "red wine vinegar",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons red wine vinegar"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0464.HEIC). Every quantity was legible or cross-checked against the method text. Page corrected from 59 to 54 per the photographed page number.",
+    "source_title": "Steak Tips with Mushroom-Onion Gravy",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "2 pounds sirloin steak tips, trimmed and cut into 1½-inch pieces",
+      "Salt and pepper",
+      "¼ cup vegetable oil",
+      "1 pound white mushrooms, trimmed and sliced ¼ inch thick",
+      "1 large onion, halved and sliced thin",
+      "2 garlic cloves, minced",
+      "2 teaspoons tomato paste",
+      "1 teaspoon minced fresh thyme or ¼ teaspoon dried",
+      "3 tablespoons all-purpose flour",
+      "1¾ cups beef broth",
+      "1 tablespoon Worcestershire sauce",
+      "1 tablespoon chopped fresh parsley",
+      "2 teaspoons red wine vinegar"
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "cauliflower-shawarma-nyt",
@@ -571,8 +869,139 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "boneless, skinless chicken thighs",
+        "quantity": "2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "2 pounds boneless, skinless chicken thighs, trimmed"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons vegetable oil"
+      },
+      {
+        "item": "celery ribs",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 celery ribs, chopped fine"
+      },
+      {
+        "item": "onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 onion, chopped fine"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "1 teaspoon minced fresh thyme or ¼ teaspoon dried"
+      },
+      {
+        "item": "all-purpose flour",
+        "quantity": "23",
+        "unit": "tbsp",
+        "category": "Bread and grains",
+        "source_text": "1¼ cups (6¼ ounces) plus 3 tablespoons all-purpose flour"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "5/2",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "2½ cups chicken broth"
+      },
+      {
+        "item": "red bell pepper",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 red bell pepper, stemmed, seeded, and cut into ½-inch pieces"
+      },
+      {
+        "item": "frozen corn",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Frozen vegetables",
+        "source_text": "1 cup frozen corn, thawed"
+      },
+      {
+        "item": "sharp cheddar cheese",
+        "quantity": "3",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "3 ounces sharp cheddar cheese, shredded (¾ cup)"
+      },
+      {
+        "item": "scallions",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 scallions, sliced thin"
+      },
+      {
+        "item": "baking powder",
+        "quantity": "3/2",
+        "unit": "tsp",
+        "category": "Bread and grains",
+        "source_text": "1½ teaspoons baking powder"
+      },
+      {
+        "item": "cayenne pepper",
+        "quantity": "1/8",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "⅛ teaspoon cayenne pepper"
+      },
+      {
+        "item": "heavy cream",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "½ cup heavy cream"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0468.HEIC). Unverified: check these against the book before enabling shopping: scallions (2 or 3); baking powder; cayenne; heavy cream (½ cup best reading). Flour (1¼ cups + 3 tbsp) and broth (2¼ + ¼ cups) cross-checked against the method; baking powder and cayenne amounts are best readings of small staple quantities.",
+    "source_title": "Southwestern-Style Chicken and Biscuits",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "2 pounds boneless, skinless chicken thighs, trimmed",
+      "Salt and pepper",
+      "3 tablespoons vegetable oil",
+      "2 celery ribs, chopped fine",
+      "1 onion, chopped fine",
+      "1 teaspoon minced fresh thyme or ¼ teaspoon dried",
+      "1¼ cups (6¼ ounces) plus 3 tablespoons all-purpose flour",
+      "2½ cups chicken broth",
+      "1 red bell pepper, stemmed, seeded, and cut into ½-inch pieces",
+      "1 cup frozen corn, thawed",
+      "3 ounces sharp cheddar cheese, shredded (¾ cup)",
+      "2 scallions, sliced thin",
+      "1½ teaspoons baking powder",
+      "⅛ teaspoon cayenne pepper",
+      "½ cup heavy cream"
+    ],
+    "needs_check": [
+      "scallions (2 or 3)",
+      "baking powder",
+      "cayenne",
+      "heavy cream (½ cup best reading)"
+    ]
   },
   {
     "id": "crock-pot-pork-w-white-beans-slow",
@@ -607,8 +1036,108 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "dried oregano",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon dried oregano"
+      },
+      {
+        "item": "red pepper flakes",
+        "quantity": "1/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "½ teaspoon red pepper flakes"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "bone-in, skin-on chicken breasts (12 oz each) or 3 lb bone-in thighs",
+        "quantity": "4",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "Four 12-ounce bone-in, skin-on chicken breasts or 3 pounds bone-in, skin-on chicken thighs, trimmed and patted dry"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons extra-virgin olive oil"
+      },
+      {
+        "item": "medium Yukon Gold potatoes",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1½ pounds medium Yukon Gold potatoes, unpeeled, cut into 1-inch-thick wedges"
+      },
+      {
+        "item": "lemons",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 lemons, halved crosswise"
+      },
+      {
+        "item": "garlic",
+        "quantity": "8",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "8 medium garlic cloves, peeled"
+      },
+      {
+        "item": "pitted Kalamata olives",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "½ cup pitted Kalamata olives, roughly chopped"
+      },
+      {
+        "item": "drained capers",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons drained capers"
+      },
+      {
+        "item": "fresh dill",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "3 tablespoons roughly chopped fresh dill, divided"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0489.HEIC). Unverified: check these against the book before enabling shopping: serving count; red pepper flakes; potatoes (1¼ or 1½ lb); olives; final ingredient line is illegible.",
+    "source_title": "Greek Chicken and Potato Traybake",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "1 teaspoon dried oregano",
+      "½ teaspoon red pepper flakes",
+      "Kosher salt and ground black pepper",
+      "Four 12-ounce bone-in, skin-on chicken breasts or 3 pounds bone-in, skin-on chicken thighs, trimmed and patted dry",
+      "2 tablespoons extra-virgin olive oil",
+      "1½ pounds medium Yukon Gold potatoes, unpeeled, cut into 1-inch-thick wedges",
+      "2 lemons, halved crosswise",
+      "8 medium garlic cloves, peeled",
+      "½ cup pitted Kalamata olives, roughly chopped",
+      "2 tablespoons drained capers",
+      "3 tablespoons roughly chopped fresh dill, divided"
+    ],
+    "needs_check": [
+      "serving count",
+      "red pepper flakes",
+      "potatoes (1¼ or 1½ lb)",
+      "olives",
+      "final ingredient line is illegible"
+    ]
   },
   {
     "id": "chicken-enchilada-casserole-unknown",
@@ -631,8 +1160,129 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "oyster sauce",
+        "quantity": "5",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "5 tablespoons oyster sauce"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Canned goods",
+        "source_text": "2 tablespoons chicken broth"
+      },
+      {
+        "item": "dry sherry",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon dry sherry"
+      },
+      {
+        "item": "packed light brown sugar",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon packed light brown sugar"
+      },
+      {
+        "item": "toasted sesame oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon toasted sesame oil"
+      },
+      {
+        "item": "cornstarch",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Bread and grains",
+        "source_text": "1 teaspoon cornstarch"
+      },
+      {
+        "item": "flank steak (1-lb)",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "1 (1-pound) flank steak, trimmed and sliced thin against grain into 2-inch-long pieces"
+      },
+      {
+        "item": "soy sauce",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons soy sauce"
+      },
+      {
+        "item": "garlic",
+        "quantity": "6",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "6 garlic cloves, minced"
+      },
+      {
+        "item": "fresh ginger",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon grated fresh ginger"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "¼ cup vegetable oil"
+      },
+      {
+        "item": "broccoli",
+        "quantity": "5/4",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1¼ pounds broccoli, florets cut into bite-size pieces, stalks peeled and cut ¼ inch thick on bias"
+      },
+      {
+        "item": "small red bell pepper",
+        "quantity": "1/2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "½ small red bell pepper, stemmed, seeded, and cut into ¼-inch pieces"
+      },
+      {
+        "item": "scallions",
+        "quantity": "3",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "3 scallions, sliced ½ inch thick on bias"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0471.HEIC). Unverified: check these against the book before enabling shopping: broccoli (1¼ or 1½ lb); red bell pepper (½ or 1 small). Oil total (¼ cup) cross-checked against the method. A handwritten note on the page reads \"4 tsp oyster sauce\".",
+    "source_title": "Stir-Fried Beef and Broccoli",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "5 tablespoons oyster sauce",
+      "2 tablespoons chicken broth",
+      "1 tablespoon dry sherry",
+      "1 tablespoon packed light brown sugar",
+      "1 teaspoon toasted sesame oil",
+      "1 teaspoon cornstarch",
+      "1 (1-pound) flank steak, trimmed and sliced thin against grain into 2-inch-long pieces",
+      "3 tablespoons soy sauce",
+      "6 garlic cloves, minced",
+      "1 tablespoon grated fresh ginger",
+      "¼ cup vegetable oil",
+      "1¼ pounds broccoli, florets cut into bite-size pieces, stalks peeled and cut ¼ inch thick on bias",
+      "½ small red bell pepper, stemmed, seeded, and cut into ¼-inch pieces",
+      "3 scallions, sliced ½ inch thick on bias"
+    ],
+    "needs_check": [
+      "broccoli (1¼ or 1½ lb)",
+      "red bell pepper (½ or 1 small)"
+    ]
   },
   {
     "id": "palestinian-herb-omelet-tn",
@@ -655,8 +1305,115 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "panko breadcrumbs",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Bread and grains",
+        "source_text": "½ cup panko breadcrumbs"
+      },
+      {
+        "item": "large egg",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "1 large egg"
+      },
+      {
+        "item": "ground pork",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound ground pork"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons ground cumin"
+      },
+      {
+        "item": "garlic",
+        "quantity": "3",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "3 medium garlic cloves, 2 finely grated, 1 thinly sliced"
+      },
+      {
+        "item": "red pepper flakes",
+        "quantity": "3/4",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "¾ teaspoon red pepper flakes, divided"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "2 tablespoons finely chopped fresh oregano, divided"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons extra-virgin olive oil, plus more to serve"
+      },
+      {
+        "item": "crushed tomatoes (28 oz can)",
+        "quantity": "1",
+        "unit": "can",
+        "category": "Canned goods",
+        "source_text": "28-ounce can crushed tomatoes"
+      },
+      {
+        "item": "ground cinnamon",
+        "quantity": "1/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "½ teaspoon ground cinnamon"
+      },
+      {
+        "item": "honey",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons honey"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0491.HEIC). Unverified: check these against the book before enabling shopping: serving count; panko; red pepper flakes; cinnamon.",
+    "source_title": "Greek Meatballs in Tomato Sauce",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "½ cup panko breadcrumbs",
+      "1 large egg",
+      "1 pound ground pork",
+      "2 teaspoons ground cumin",
+      "3 medium garlic cloves, 2 finely grated, 1 thinly sliced",
+      "¾ teaspoon red pepper flakes, divided",
+      "2 tablespoons finely chopped fresh oregano, divided",
+      "Kosher salt and ground black pepper",
+      "2 tablespoons extra-virgin olive oil, plus more to serve",
+      "28-ounce can crushed tomatoes",
+      "½ teaspoon ground cinnamon",
+      "2 teaspoons honey"
+    ],
+    "needs_check": [
+      "serving count",
+      "panko",
+      "red pepper flakes",
+      "cinnamon"
+    ]
   },
   {
     "id": "spicy-beef-kebab-w-tomato-sumac-sauce-mtn",
@@ -691,8 +1448,113 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "roasted and salted pistachio meats",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "1 cup roasted and salted pistachio meats (shelled)"
+      },
+      {
+        "item": "dried mint",
+        "quantity": "5/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2½ teaspoons dried mint"
+      },
+      {
+        "item": "85 percent lean ground beef",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1½ pounds 85 percent lean ground beef"
+      },
+      {
+        "item": "fresh dill",
+        "quantity": "5",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "5 tablespoons chopped fresh dill, divided"
+      },
+      {
+        "item": "fresh mint",
+        "quantity": "4",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "4 tablespoons chopped fresh mint, divided"
+      },
+      {
+        "item": "garlic",
+        "quantity": "4",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "4 medium garlic cloves, minced"
+      },
+      {
+        "item": "ground allspice",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon ground allspice"
+      },
+      {
+        "item": "cayenne pepper",
+        "quantity": "1/4",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "¼ teaspoon cayenne pepper"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "large eggs (1 whole plus 2 yolks)",
+        "quantity": "3",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "1 large egg plus 2 large egg yolks, beaten"
+      },
+      {
+        "item": "plain whole-milk yogurt",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "1 cup plain whole-milk yogurt"
+      },
+      {
+        "item": "grapeseed or other neutral oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons grapeseed or other neutral oil"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0481.HEIC, IMG_0482.HEIC). Unverified: check these against the book before enabling shopping: ground beef (1¼ or 1½ lb); cayenne. IMG_0481 and IMG_0482 are two photographs of the same page; merged into one record.",
+    "source_title": "Pistachio-Mint Beef Kofta",
+    "source_yield": "4 servings",
+    "source_ingredients": [
+      "1 cup roasted and salted pistachio meats (shelled)",
+      "2½ teaspoons dried mint",
+      "1½ pounds 85 percent lean ground beef",
+      "5 tablespoons chopped fresh dill, divided",
+      "4 tablespoons chopped fresh mint, divided",
+      "4 medium garlic cloves, minced",
+      "1 teaspoon ground allspice",
+      "¼ teaspoon cayenne pepper",
+      "Kosher salt and ground black pepper",
+      "1 large egg plus 2 large egg yolks, beaten",
+      "1 cup plain whole-milk yogurt",
+      "2 tablespoons grapeseed or other neutral oil"
+    ],
+    "needs_check": [
+      "ground beef (1¼ or 1½ lb)",
+      "cayenne"
+    ]
   },
   {
     "id": "soy-braised-tofu-w-bok-choy-ezw",
@@ -833,8 +1695,98 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "lemons",
+        "quantity": "3",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "3 lemons"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "¼ cup extra-virgin olive oil, plus extra to serve"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 medium garlic cloves, finely grated"
+      },
+      {
+        "item": "fresh ginger",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon finely grated fresh ginger"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon ground cumin"
+      },
+      {
+        "item": "ground coriander",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon ground coriander"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "honey",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons honey, divided"
+      },
+      {
+        "item": "boneless, skinless chicken thighs",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1½ pounds boneless, skinless chicken thighs, trimmed and cut crosswise into thirds"
+      },
+      {
+        "item": "fresh cilantro, flat-leaf parsley or mint",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "¼ cup minced fresh cilantro, flat-leaf parsley or mint"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0486.HEIC). Unverified: check these against the book before enabling shopping: olive oil; chicken thighs (1¼ or 1½ lb); herbs.",
+    "source_title": "Moroccan Chicken Skewers",
+    "source_yield": "4 servings",
+    "source_ingredients": [
+      "3 lemons",
+      "¼ cup extra-virgin olive oil, plus extra to serve",
+      "2 medium garlic cloves, finely grated",
+      "1 tablespoon finely grated fresh ginger",
+      "1 tablespoon ground cumin",
+      "1 tablespoon ground coriander",
+      "Kosher salt and ground black pepper",
+      "3 tablespoons honey, divided",
+      "1½ pounds boneless, skinless chicken thighs, trimmed and cut crosswise into thirds",
+      "¼ cup minced fresh cilantro, flat-leaf parsley or mint"
+    ],
+    "needs_check": [
+      "olive oil",
+      "chicken thighs (1¼ or 1½ lb)",
+      "herbs"
+    ]
   },
   {
     "id": "chapli-burgers-nyt",
@@ -1025,8 +1977,129 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "bone-in chicken thighs (5- to 7-oz)",
+        "quantity": "8",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "8 (5- to 7-ounce) bone-in chicken thighs, trimmed"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon vegetable oil"
+      },
+      {
+        "item": "onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 onion, chopped fine"
+      },
+      {
+        "item": "garlic",
+        "quantity": "6",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "6 garlic cloves, minced"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh thyme or 1 teaspoon dried"
+      },
+      {
+        "item": "anchovy fillets",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Canned goods",
+        "source_text": "2 anchovy fillets, rinsed and minced"
+      },
+      {
+        "item": "all-purpose flour",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Bread and grains",
+        "source_text": "2 tablespoons all-purpose flour"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "3/4",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "¾ cup chicken broth"
+      },
+      {
+        "item": "carrots",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1 pound carrots, peeled and halved crosswise"
+      },
+      {
+        "item": "Swiss chard",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1½ pounds Swiss chard, stemmed and sliced into ½-inch-wide strips"
+      },
+      {
+        "item": "whole-grain mustard",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons whole-grain mustard"
+      },
+      {
+        "item": "unsalted butter",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "1 tablespoon unsalted butter"
+      },
+      {
+        "item": "lemon (zest and juice)",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 teaspoon grated lemon zest plus 2 teaspoons juice"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0466.HEIC). Unverified: check these against the book before enabling shopping: chicken broth (½ or ¾ cup); Swiss chard (1¼ or 1½ lb).",
+    "source_title": "Braised Chicken Thighs with Swiss Chard and Carrots",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "8 (5- to 7-ounce) bone-in chicken thighs, trimmed",
+      "Salt and pepper",
+      "1 tablespoon vegetable oil",
+      "1 onion, chopped fine",
+      "6 garlic cloves, minced",
+      "1 tablespoon minced fresh thyme or 1 teaspoon dried",
+      "2 anchovy fillets, rinsed and minced",
+      "2 tablespoons all-purpose flour",
+      "¾ cup chicken broth",
+      "1 pound carrots, peeled and halved crosswise",
+      "1½ pounds Swiss chard, stemmed and sliced into ½-inch-wide strips",
+      "3 tablespoons whole-grain mustard",
+      "1 tablespoon unsalted butter",
+      "1 teaspoon grated lemon zest plus 2 teaspoons juice"
+    ],
+    "needs_check": [
+      "chicken broth (½ or ¾ cup)",
+      "Swiss chard (1¼ or 1½ lb)"
+    ]
   },
   {
     "id": "rishia-zimmern-s-chicken-w-shallots-nyt",
@@ -1136,8 +2209,73 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "slices bacon",
+        "quantity": "8",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "8 slices bacon"
+      },
+      {
+        "item": "mayonnaise",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "½ cup mayonnaise"
+      },
+      {
+        "item": "oil-packed sun-dried tomatoes (plus ¼ cup packing oil)",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "¼ cup oil-packed sun-dried tomatoes, rinsed, patted dry, and minced, plus ¼ cup tomato packing oil"
+      },
+      {
+        "item": "slices crusty bread (1/2-inch-thick)",
+        "quantity": "8",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "8 (½-inch-thick) slices crusty bread"
+      },
+      {
+        "item": "thinly sliced Swiss cheese",
+        "quantity": "8",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "8 ounces thinly sliced Swiss cheese"
+      },
+      {
+        "item": "thinly sliced smoked turkey",
+        "quantity": "8",
+        "unit": "oz",
+        "category": "Meat",
+        "source_text": "8 ounces thinly sliced smoked turkey"
+      },
+      {
+        "item": "baby arugula",
+        "quantity": "2",
+        "unit": "oz",
+        "category": "Produce",
+        "source_text": "2 ounces (2 cups) baby arugula"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0474.HEIC). Unverified: check these against the book before enabling shopping: mayonnaise; sun-dried tomatoes and packing oil.",
+    "source_title": "Smoked Turkey Club Panini",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "8 slices bacon",
+      "½ cup mayonnaise",
+      "¼ cup oil-packed sun-dried tomatoes, rinsed, patted dry, and minced, plus ¼ cup tomato packing oil",
+      "8 (½-inch-thick) slices crusty bread",
+      "8 ounces thinly sliced Swiss cheese",
+      "8 ounces thinly sliced smoked turkey",
+      "2 ounces (2 cups) baby arugula"
+    ],
+    "needs_check": [
+      "mayonnaise",
+      "sun-dried tomatoes and packing oil"
+    ]
   },
   {
     "id": "turmeric-black-pepper-chicken-nyt",
@@ -1409,8 +2547,138 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "corn tortillas (6-inch)",
+        "quantity": "16",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "16 (6-inch) corn tortillas, cut into 8 wedges"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "¼ cup vegetable oil"
+      },
+      {
+        "item": "Salt",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt"
+      },
+      {
+        "item": "dried guajillo chiles",
+        "quantity": "5",
+        "unit": "each",
+        "category": "Oils and spices",
+        "source_text": "5 dried guajillo chiles, stemmed, seeded, and torn into ½-inch pieces (½ cup)"
+      },
+      {
+        "item": "peeled tomatoes (28-oz)",
+        "quantity": "1",
+        "unit": "can",
+        "category": "Canned goods",
+        "source_text": "1 (28-ounce) can whole peeled tomatoes"
+      },
+      {
+        "item": "onion",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "1 cup finely chopped onion"
+      },
+      {
+        "item": "poblano chile",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 poblano chile, stemmed, seeded, and chopped"
+      },
+      {
+        "item": "jalapeño chile",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 jalapeño chile, stemmed, seeded, and chopped"
+      },
+      {
+        "item": "garlic",
+        "quantity": "3",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "3 garlic cloves, peeled and chopped"
+      },
+      {
+        "item": "fresh cilantro (8 sprigs plus 2 tbsp minced)",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Produce",
+        "source_text": "8 sprigs fresh cilantro plus 2 tablespoons minced"
+      },
+      {
+        "item": "boneless, skinless chicken breasts",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1½ pounds boneless, skinless chicken breasts, trimmed"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "3/2",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "1½ cups chicken broth"
+      },
+      {
+        "item": "queso fresco",
+        "quantity": "4",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "4 ounces queso fresco, crumbled (1 cup)"
+      },
+      {
+        "item": "avocado",
+        "quantity": "1/2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "½ avocado, halved, pitted, and cut into ½-inch pieces"
+      },
+      {
+        "item": "radishes",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 radishes, trimmed and sliced thin"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0467.HEIC). Unverified: check these against the book before enabling shopping: chicken breasts (1¼ or 1½ lb); chicken broth (1¼ or 1½ cups); avocado (½ or 1). Oil is 2 tablespoons per baking sheet (¼ cup total).",
+    "source_title": "Chicken Chilaquiles",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "16 (6-inch) corn tortillas, cut into 8 wedges",
+      "¼ cup vegetable oil",
+      "Salt",
+      "5 dried guajillo chiles, stemmed, seeded, and torn into ½-inch pieces (½ cup)",
+      "1 (28-ounce) can whole peeled tomatoes",
+      "1 cup finely chopped onion",
+      "1 poblano chile, stemmed, seeded, and chopped",
+      "1 jalapeño chile, stemmed, seeded, and chopped",
+      "3 garlic cloves, peeled and chopped",
+      "8 sprigs fresh cilantro plus 2 tablespoons minced",
+      "1½ pounds boneless, skinless chicken breasts, trimmed",
+      "1½ cups chicken broth",
+      "4 ounces queso fresco, crumbled (1 cup)",
+      "½ avocado, halved, pitted, and cut into ½-inch pieces",
+      "2 radishes, trimmed and sliced thin"
+    ],
+    "needs_check": [
+      "chicken breasts (1¼ or 1½ lb)",
+      "chicken broth (1¼ or 1½ cups)",
+      "avocado (½ or 1)"
+    ]
   },
   {
     "id": "lombardy-chicken-rice-mtn",
@@ -1421,8 +2689,113 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "boneless, skinless chicken thighs",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound boneless, skinless chicken thighs, trimmed and cut into 1-inch pieces"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "low-sodium chicken broth",
+        "quantity": "5/2",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "2½ cups low-sodium chicken broth"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons extra-virgin olive oil"
+      },
+      {
+        "item": "medium yellow onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 medium yellow onion, chopped"
+      },
+      {
+        "item": "medium carrots",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 medium carrots, chopped"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 medium garlic cloves, thinly sliced"
+      },
+      {
+        "item": "dry white wine",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "½ cup dry white wine"
+      },
+      {
+        "item": "Arborio rice",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Bread and grains",
+        "source_text": "1 cup Arborio rice"
+      },
+      {
+        "item": "fresh chives",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "¼ cup chopped fresh chives"
+      },
+      {
+        "item": "salted butter",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "2 tablespoons salted butter, cut into 4 pieces"
+      },
+      {
+        "item": "Parmesan cheese",
+        "quantity": "2",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "2 ounces Parmesan cheese, finely grated (1 cup)"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0488.HEIC). Unverified: check these against the book before enabling shopping: chicken thighs (1 lb best reading); chives.",
+    "source_title": "Lombardy-Style Rice with Chicken",
+    "source_yield": "4 servings",
+    "source_ingredients": [
+      "1 pound boneless, skinless chicken thighs, trimmed and cut into 1-inch pieces",
+      "Kosher salt and ground black pepper",
+      "2½ cups low-sodium chicken broth",
+      "2 tablespoons extra-virgin olive oil",
+      "1 medium yellow onion, chopped",
+      "2 medium carrots, chopped",
+      "2 medium garlic cloves, thinly sliced",
+      "½ cup dry white wine",
+      "1 cup Arborio rice",
+      "¼ cup chopped fresh chives",
+      "2 tablespoons salted butter, cut into 4 pieces",
+      "2 ounces Parmesan cheese, finely grated (1 cup)"
+    ],
+    "needs_check": [
+      "chicken thighs (1 lb best reading)",
+      "chives"
+    ]
   },
   {
     "id": "baked-feta-w-tomato-broccolini-nyt",
@@ -1588,8 +2961,137 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "plain Greek yogurt",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "½ cup plain Greek yogurt"
+      },
+      {
+        "item": "cucumber",
+        "quantity": "1/2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "½ cucumber, peeled, halved lengthwise, seeded, and chopped fine"
+      },
+      {
+        "item": "lemon juice",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "2 tablespoons lemon juice"
+      },
+      {
+        "item": "garlic",
+        "quantity": "3",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "3 garlic cloves, minced"
+      },
+      {
+        "item": "fresh mint or dill",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh mint or dill"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "pita breads (8-inch)",
+        "quantity": "4",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "4 (8-inch) pita breads"
+      },
+      {
+        "item": "onion",
+        "quantity": "1/2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "½ onion, chopped coarse"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh oregano or 1 teaspoon dried"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon ground cumin"
+      },
+      {
+        "item": "ground lamb",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound ground lamb"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon vegetable oil"
+      },
+      {
+        "item": "large tomato",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 large tomato, sliced thin"
+      },
+      {
+        "item": "shredded lettuce",
+        "quantity": "2",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "2 cups shredded lettuce"
+      },
+      {
+        "item": "feta cheese",
+        "quantity": "2",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "2 ounces feta cheese, crumbled (½ cup)"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0475.HEIC). Unverified: check these against the book before enabling shopping: serving count not legible; Greek yogurt.",
+    "source_title": "Middle Eastern-Style Gyros",
+    "source_yield": "Serves 4 (not legible; 4 pitas)",
+    "source_ingredients": [
+      "½ cup plain Greek yogurt",
+      "½ cucumber, peeled, halved lengthwise, seeded, and chopped fine",
+      "2 tablespoons lemon juice",
+      "3 garlic cloves, minced",
+      "1 tablespoon minced fresh mint or dill",
+      "Salt and pepper",
+      "4 (8-inch) pita breads",
+      "½ onion, chopped coarse",
+      "1 tablespoon minced fresh oregano or 1 teaspoon dried",
+      "1 teaspoon ground cumin",
+      "1 pound ground lamb",
+      "1 teaspoon vegetable oil",
+      "1 large tomato, sliced thin",
+      "2 cups shredded lettuce",
+      "2 ounces feta cheese, crumbled (½ cup)"
+    ],
+    "needs_check": [
+      "serving count not legible",
+      "Greek yogurt"
+    ]
   },
   {
     "id": "keema-matar-tn",
@@ -1600,8 +3102,116 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "whole peeled tomatoes (14.5 oz can)",
+        "quantity": "1",
+        "unit": "can",
+        "category": "Canned goods",
+        "source_text": "14½-ounce can whole peeled tomatoes"
+      },
+      {
+        "item": "tomato paste",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Canned goods",
+        "source_text": "2 tablespoons tomato paste"
+      },
+      {
+        "item": "grapeseed or other neutral oil",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons grapeseed or other neutral oil"
+      },
+      {
+        "item": "large red onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 large red onion, finely chopped"
+      },
+      {
+        "item": "garlic",
+        "quantity": "4",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "4 medium garlic cloves, finely grated"
+      },
+      {
+        "item": "fresh ginger",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "2 teaspoons finely grated fresh ginger"
+      },
+      {
+        "item": "garam masala",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons garam masala"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "90 percent lean ground beef",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound 90 percent lean ground beef"
+      },
+      {
+        "item": "frozen peas",
+        "quantity": "2",
+        "unit": "cup",
+        "category": "Frozen vegetables",
+        "source_text": "2 cups frozen peas"
+      },
+      {
+        "item": "plain whole-milk yogurt",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "½ cup plain whole-milk yogurt, plus more to serve"
+      },
+      {
+        "item": "fresh cilantro",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "½ cup chopped fresh cilantro"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0479.HEIC). Unverified: check these against the book before enabling shopping: tomato style (whole peeled assumed; crushed by hand); fresh ginger (amount missing); garam masala; yogurt; cilantro.",
+    "source_title": "Indian-Spiced Beef and Peas (Keema Matar)",
+    "source_yield": "4 servings",
+    "source_ingredients": [
+      "14½-ounce can whole peeled tomatoes",
+      "2 tablespoons tomato paste",
+      "3 tablespoons grapeseed or other neutral oil",
+      "1 large red onion, finely chopped",
+      "4 medium garlic cloves, finely grated",
+      "2 teaspoons finely grated fresh ginger",
+      "3 tablespoons garam masala",
+      "Kosher salt and ground black pepper",
+      "1 pound 90 percent lean ground beef",
+      "2 cups frozen peas",
+      "½ cup plain whole-milk yogurt, plus more to serve",
+      "½ cup chopped fresh cilantro"
+    ],
+    "needs_check": [
+      "tomato style (whole peeled assumed; crushed by hand)",
+      "fresh ginger (amount missing)",
+      "garam masala",
+      "yogurt",
+      "cilantro"
+    ]
   },
   {
     "id": "pasta-w-italian-sausage-tomatoes-eggplant-mtn",
@@ -1612,8 +3222,98 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons extra-virgin olive oil, plus more to serve"
+      },
+      {
+        "item": "cherry or grape tomatoes",
+        "quantity": "2",
+        "unit": "pint",
+        "category": "Produce",
+        "source_text": "2 pints cherry or grape tomatoes"
+      },
+      {
+        "item": "small red onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 small red onion, finely chopped"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "hot Italian sausage",
+        "quantity": "8",
+        "unit": "oz",
+        "category": "Meat",
+        "source_text": "8 ounces hot Italian sausage, casing removed"
+      },
+      {
+        "item": "eggplant",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1 pound eggplant, peeled and cut into ½-inch cubes"
+      },
+      {
+        "item": "campanelle, gemelli or cavatappi pasta",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Bread and grains",
+        "source_text": "1 pound campanelle, gemelli or cavatappi pasta"
+      },
+      {
+        "item": "nutmeg",
+        "quantity": "1/4",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "¼ teaspoon grated nutmeg"
+      },
+      {
+        "item": "lightly packed fresh basil",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "1 cup lightly packed fresh basil, torn if large"
+      },
+      {
+        "item": "Parmesan or pecorino Romano",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Dairy",
+        "source_text": "Finely grated Parmesan or pecorino Romano, to serve"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0492.HEIC). Unverified: check these against the book before enabling shopping: serving count; eggplant cube size; nutmeg.",
+    "source_title": "Pasta with Italian Sausage, Tomatoes and Eggplant",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "3 tablespoons extra-virgin olive oil, plus more to serve",
+      "2 pints cherry or grape tomatoes",
+      "1 small red onion, finely chopped",
+      "Kosher salt and ground black pepper",
+      "8 ounces hot Italian sausage, casing removed",
+      "1 pound eggplant, peeled and cut into ½-inch cubes",
+      "1 pound campanelle, gemelli or cavatappi pasta",
+      "¼ teaspoon grated nutmeg",
+      "1 cup lightly packed fresh basil, torn if large",
+      "Finely grated Parmesan or pecorino Romano, to serve"
+    ],
+    "needs_check": [
+      "serving count",
+      "eggplant cube size",
+      "nutmeg"
+    ]
   },
   {
     "id": "coconut-sticky-rice-w-chicken-nyt",
@@ -1906,8 +3606,127 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "Dried wide, thick wheat noodles",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Bread and grains",
+        "source_text": "Dried wide, thick wheat noodles (such as udon)"
+      },
+      {
+        "item": "Grapeseed or other neutral oil",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Oils and spices",
+        "source_text": "Grapeseed or other neutral oil"
+      },
+      {
+        "item": "Fresh shiitake mushrooms",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Produce",
+        "source_text": "Fresh shiitake mushrooms, stemmed and finely chopped"
+      },
+      {
+        "item": "Ground pork",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Meat",
+        "source_text": "Ground pork"
+      },
+      {
+        "item": "Scallions",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Produce",
+        "source_text": "Scallions, white and light green parts minced, dark green tops thinly sliced"
+      },
+      {
+        "item": "garlic",
+        "quantity": "4",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "4 medium garlic cloves, minced"
+      },
+      {
+        "item": "Red pepper flakes",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Red pepper flakes"
+      },
+      {
+        "item": "Dry sherry",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Oils and spices",
+        "source_text": "Dry sherry"
+      },
+      {
+        "item": "black bean garlic sauce",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "3 tablespoons black bean garlic sauce"
+      },
+      {
+        "item": "hoisin sauce",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon hoisin sauce"
+      },
+      {
+        "item": "low-sodium soy sauce",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon low-sodium soy sauce"
+      },
+      {
+        "item": "unseasoned rice vinegar",
+        "quantity": "7",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons plus 1 teaspoon unseasoned rice vinegar, divided"
+      },
+      {
+        "item": "English cucumber",
+        "quantity": "1/2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "½ English cucumber, thinly sliced on the diagonal, then cut into matchsticks"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0480.HEIC). Unverified: check these against the book before enabling shopping: serving count; noodles; oil; shiitake mushrooms; ground pork; scallions; red pepper flakes; dry sherry.",
+    "source_title": "Black Bean Noodles with Pork and Mushrooms",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "Dried wide, thick wheat noodles (such as udon)",
+      "Grapeseed or other neutral oil",
+      "Fresh shiitake mushrooms, stemmed and finely chopped",
+      "Ground pork",
+      "Scallions, white and light green parts minced, dark green tops thinly sliced",
+      "4 medium garlic cloves, minced",
+      "Red pepper flakes",
+      "Dry sherry",
+      "3 tablespoons black bean garlic sauce",
+      "1 tablespoon hoisin sauce",
+      "1 tablespoon low-sodium soy sauce",
+      "2 tablespoons plus 1 teaspoon unseasoned rice vinegar, divided",
+      "½ English cucumber, thinly sliced on the diagonal, then cut into matchsticks"
+    ],
+    "needs_check": [
+      "serving count",
+      "noodles",
+      "oil",
+      "shiitake mushrooms",
+      "ground pork",
+      "scallions",
+      "red pepper flakes",
+      "dry sherry"
+    ]
   },
   {
     "id": "pasta-w-tomato-capers-herbs-mtn",
@@ -2321,8 +4140,107 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "plain whole-milk yogurt",
+        "quantity": "6",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "6 tablespoons plain whole-milk yogurt"
+      },
+      {
+        "item": "lemon (zest)",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 teaspoon grated lemon zest"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "3 tablespoons minced fresh oregano, divided"
+      },
+      {
+        "item": "sumac",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons sumac, divided"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "campanelle or other short pasta",
+        "quantity": "12",
+        "unit": "oz",
+        "category": "Bread and grains",
+        "source_text": "12 ounces campanelle or other short pasta"
+      },
+      {
+        "item": "salted butter",
+        "quantity": "8",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "8 tablespoons (1 stick) salted butter, cut into 4 pieces"
+      },
+      {
+        "item": "tomato paste",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "¼ cup tomato paste"
+      },
+      {
+        "item": "garlic",
+        "quantity": "4",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "4 medium garlic cloves, minced"
+      },
+      {
+        "item": "lightly packed fresh mint",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "½ cup lightly packed fresh mint, chopped"
+      },
+      {
+        "item": "lightly packed fresh flat-leaf parsley",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "½ cup lightly packed fresh flat-leaf parsley, chopped"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0485.HEIC). Unverified: check these against the book before enabling shopping: serving count; tomato paste; mint; parsley.",
+    "source_title": "Pasta with Browned Butter, Yogurt and Herbs",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "6 tablespoons plain whole-milk yogurt",
+      "1 teaspoon grated lemon zest",
+      "3 tablespoons minced fresh oregano, divided",
+      "2 teaspoons sumac, divided",
+      "Kosher salt and ground black pepper",
+      "12 ounces campanelle or other short pasta",
+      "8 tablespoons (1 stick) salted butter, cut into 4 pieces",
+      "¼ cup tomato paste",
+      "4 medium garlic cloves, minced",
+      "½ cup lightly packed fresh mint, chopped",
+      "½ cup lightly packed fresh flat-leaf parsley, chopped"
+    ],
+    "needs_check": [
+      "serving count",
+      "tomato paste",
+      "mint",
+      "parsley"
+    ]
   },
   {
     "id": "chorizo-rice-unknown",
@@ -2438,8 +4356,156 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "vegetable oil",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "¼ cup vegetable oil"
+      },
+      {
+        "item": "ground pork",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound ground pork"
+      },
+      {
+        "item": "scallions",
+        "quantity": "6",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "6 scallions, white and green parts separated and sliced thin"
+      },
+      {
+        "item": "chili powder",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons chili powder"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh oregano or 1 teaspoon dried"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "black beans (15-oz)",
+        "quantity": "1",
+        "unit": "can",
+        "category": "Canned goods",
+        "source_text": "1 (15-ounce) can black beans, rinsed"
+      },
+      {
+        "item": "diced tomatoes (14.5-oz)",
+        "quantity": "1",
+        "unit": "can",
+        "category": "Canned goods",
+        "source_text": "1 (14.5-ounce) can diced tomatoes"
+      },
+      {
+        "item": "frozen corn",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Frozen vegetables",
+        "source_text": "1 cup frozen corn"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "½ cup chicken broth"
+      },
+      {
+        "item": "pepper Jack cheese",
+        "quantity": "4",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "4 ounces pepper Jack cheese, shredded (1 cup)"
+      },
+      {
+        "item": "all-purpose flour",
+        "quantity": "3/4",
+        "unit": "cup",
+        "category": "Bread and grains",
+        "source_text": "¾ cup (3¾ ounces) all-purpose flour"
+      },
+      {
+        "item": "cornmeal",
+        "quantity": "3/4",
+        "unit": "cup",
+        "category": "Bread and grains",
+        "source_text": "¾ cup (3¾ ounces) cornmeal"
+      },
+      {
+        "item": "baking powder",
+        "quantity": "3/4",
+        "unit": "tsp",
+        "category": "Bread and grains",
+        "source_text": "¾ teaspoon baking powder"
+      },
+      {
+        "item": "baking soda",
+        "quantity": "1/4",
+        "unit": "tsp",
+        "category": "Bread and grains",
+        "source_text": "¼ teaspoon baking soda"
+      },
+      {
+        "item": "buttermilk",
+        "quantity": "3/4",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "¾ cup buttermilk"
+      },
+      {
+        "item": "large egg",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "1 large egg"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0473.HEIC). Unverified: check these against the book before enabling shopping: serving count not legible; chicken broth; baking powder; baking soda; buttermilk.",
+    "source_title": "Pork Tamale Pie",
+    "source_yield": "Serves 4 (not legible; assumed)",
+    "source_ingredients": [
+      "¼ cup vegetable oil",
+      "1 pound ground pork",
+      "6 scallions, white and green parts separated and sliced thin",
+      "2 tablespoons chili powder",
+      "1 tablespoon minced fresh oregano or 1 teaspoon dried",
+      "Salt and pepper",
+      "1 (15-ounce) can black beans, rinsed",
+      "1 (14.5-ounce) can diced tomatoes",
+      "1 cup frozen corn",
+      "½ cup chicken broth",
+      "4 ounces pepper Jack cheese, shredded (1 cup)",
+      "¾ cup (3¾ ounces) all-purpose flour",
+      "¾ cup (3¾ ounces) cornmeal",
+      "¾ teaspoon baking powder",
+      "¼ teaspoon baking soda",
+      "¾ cup buttermilk",
+      "1 large egg"
+    ],
+    "needs_check": [
+      "serving count not legible",
+      "chicken broth",
+      "baking powder",
+      "baking soda",
+      "buttermilk"
+    ]
   },
   {
     "id": "tomato-coconut-curry-w-chicken-w30",
@@ -2462,8 +4528,108 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "hot smoked paprika",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons hot smoked paprika"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "2 teaspoons fresh thyme, minced"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "pork tenderloins (1¼ lb)",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "Two 1¼-pound pork tenderloins, trimmed of silver skin and halved crosswise"
+      },
+      {
+        "item": "grapeseed or other neutral oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons grapeseed or other neutral oil"
+      },
+      {
+        "item": "garlic",
+        "quantity": "6",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "6 medium garlic cloves, thinly sliced"
+      },
+      {
+        "item": "honey",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons honey"
+      },
+      {
+        "item": "low-sodium chicken broth",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "½ cup low-sodium chicken broth"
+      },
+      {
+        "item": "sherry vinegar",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons sherry vinegar"
+      },
+      {
+        "item": "salted butter",
+        "quantity": "6",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "6 tablespoons (¾ stick) salted butter, chilled and cut into 6 pieces"
+      },
+      {
+        "item": "fresh flat-leaf parsley",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Produce",
+        "source_text": "Chopped fresh flat-leaf parsley"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0487.HEIC). Unverified: check these against the book before enabling shopping: serving count; pork tenderloin size; garlic cloves; chicken broth; parsley amount.",
+    "source_title": "Paprika-Rubbed Pork Tenderloin",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "2 teaspoons hot smoked paprika",
+      "2 teaspoons fresh thyme, minced",
+      "Kosher salt and ground black pepper",
+      "Two 1¼-pound pork tenderloins, trimmed of silver skin and halved crosswise",
+      "2 tablespoons grapeseed or other neutral oil",
+      "6 medium garlic cloves, thinly sliced",
+      "2 teaspoons honey",
+      "½ cup low-sodium chicken broth",
+      "2 tablespoons sherry vinegar",
+      "6 tablespoons (¾ stick) salted butter, chilled and cut into 6 pieces",
+      "Chopped fresh flat-leaf parsley"
+    ],
+    "needs_check": [
+      "serving count",
+      "pork tenderloin size",
+      "garlic cloves",
+      "chicken broth",
+      "parsley amount"
+    ]
   },
   {
     "id": "rice-noodles-w-egg-drop-gravy-nyt",
@@ -2625,8 +4791,116 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "sake",
+        "quantity": "4",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "4 tablespoons sake, divided"
+      },
+      {
+        "item": "cornstarch",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Bread and grains",
+        "source_text": "1 tablespoon cornstarch"
+      },
+      {
+        "item": "boneless, skinless chicken thighs",
+        "quantity": "2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "2 pounds boneless, skinless chicken thighs, trimmed and cut into 1-inch pieces"
+      },
+      {
+        "item": "grapeseed or other neutral oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons grapeseed or other neutral oil, divided"
+      },
+      {
+        "item": "mirin",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "½ cup mirin"
+      },
+      {
+        "item": "soy sauce",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "¼ cup soy sauce, plus more as needed"
+      },
+      {
+        "item": "fresh ginger",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon finely grated fresh ginger"
+      },
+      {
+        "item": "ground black pepper",
+        "quantity": "1/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "½ teaspoon ground black pepper"
+      },
+      {
+        "item": "cooked Japanese-style short-grain rice",
+        "quantity": "3",
+        "unit": "cup",
+        "category": "Bread and grains",
+        "source_text": "3 cups cooked Japanese-style short-grain rice"
+      },
+      {
+        "item": "cucumber (3-inch piece)",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "One 3-inch piece cucumber, cut into thin matchsticks (½ cup)"
+      },
+      {
+        "item": "scallions",
+        "quantity": "3",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "3 scallions, thinly sliced on diagonal"
+      },
+      {
+        "item": "sesame seeds",
+        "quantity": "4",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "4 teaspoons sesame seeds, toasted"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0483.HEIC). Unverified: check these against the book before enabling shopping: serving count; mirin; soy sauce; black pepper; one ingredient line after cornstarch is illegible.",
+    "source_title": "Chicken Teriyaki Donburi",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "4 tablespoons sake, divided",
+      "1 tablespoon cornstarch",
+      "2 pounds boneless, skinless chicken thighs, trimmed and cut into 1-inch pieces",
+      "2 tablespoons grapeseed or other neutral oil, divided",
+      "½ cup mirin",
+      "¼ cup soy sauce, plus more as needed",
+      "1 tablespoon finely grated fresh ginger",
+      "½ teaspoon ground black pepper",
+      "3 cups cooked Japanese-style short-grain rice",
+      "One 3-inch piece cucumber, cut into thin matchsticks (½ cup)",
+      "3 scallions, thinly sliced on diagonal",
+      "4 teaspoons sesame seeds, toasted"
+    ],
+    "needs_check": [
+      "serving count",
+      "mirin",
+      "soy sauce",
+      "black pepper",
+      "one ingredient line after cornstarch is illegible"
+    ]
   },
   {
     "id": "flank-steak-tacos-ci",
@@ -2637,8 +4911,98 @@
     "servings": 4,
     "enabled": true,
     "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients": [
+      {
+        "item": "ground cumin",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon ground cumin"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "flank steak (1 1/2-lb)",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "1 (1½-pound) flank steak, trimmed"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons vegetable oil"
+      },
+      {
+        "item": "fresh or thawed frozen corn",
+        "quantity": "3/2",
+        "unit": "cup",
+        "category": "Frozen vegetables",
+        "source_text": "1½ cups fresh or thawed frozen corn"
+      },
+      {
+        "item": "red onion",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Produce",
+        "source_text": "¼ cup finely chopped red onion"
+      },
+      {
+        "item": "jalapeño chile",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 jalapeño chile, stemmed, seeded, and minced"
+      },
+      {
+        "item": "lime juice",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "2 tablespoons lime juice"
+      },
+      {
+        "item": "fresh cilantro",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh cilantro"
+      },
+      {
+        "item": "corn tortillas (6-inch)",
+        "quantity": "12",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "12 (6-inch) corn tortillas, warmed"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0477.HEIC). Unverified: check these against the book before enabling shopping: flank steak size; corn; red onion.",
+    "source_title": "Flank Steak Tacos with Charred Corn Salsa",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "1 teaspoon ground cumin",
+      "Salt and pepper",
+      "1 (1½-pound) flank steak, trimmed",
+      "2 tablespoons vegetable oil",
+      "1½ cups fresh or thawed frozen corn",
+      "¼ cup finely chopped red onion",
+      "1 jalapeño chile, stemmed, seeded, and minced",
+      "2 tablespoons lime juice",
+      "1 tablespoon minced fresh cilantro",
+      "12 (6-inch) corn tortillas, warmed"
+    ],
+    "needs_check": [
+      "flank steak size",
+      "corn",
+      "red onion"
+    ]
   },
   {
     "id": "cheesy-white-bean-tomato-bake-nyt",
@@ -2735,9 +5099,103 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
-    "ingredients": [],
-    "notes": "Imported from handwritten sticks; ingredient data pending."
+    "ingredients_verified": true,
+    "ingredients": [
+      {
+        "item": "unsalted butter",
+        "quantity": "4",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "4 tablespoons unsalted butter, softened"
+      },
+      {
+        "item": "garlic",
+        "quantity": "3",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "3 garlic cloves, minced"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "2 teaspoons minced fresh thyme"
+      },
+      {
+        "item": "fresh chives",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "2 teaspoons minced fresh chives"
+      },
+      {
+        "item": "pork tenderloins (1-lb)",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "2 (1-pound) pork tenderloins, trimmed and each cut on angle into 4 equal pieces"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons vegetable oil"
+      },
+      {
+        "item": "green beans",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1 pound green beans, trimmed and cut into 2-inch lengths"
+      },
+      {
+        "item": "prepared horseradish",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon prepared horseradish, drained"
+      },
+      {
+        "item": "fresh parsley",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh parsley"
+      },
+      {
+        "item": "lemon wedges",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Produce",
+        "source_text": "Lemon wedges"
+      }
+    ],
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0472.HEIC). Every quantity was legible or cross-checked against the method text.",
+    "source_title": "Pan-Seared Pork Cutlets with Horseradish and Herbed Green Beans",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "4 tablespoons unsalted butter, softened",
+      "3 garlic cloves, minced",
+      "2 teaspoons minced fresh thyme",
+      "2 teaspoons minced fresh chives",
+      "2 (1-pound) pork tenderloins, trimmed and each cut on angle into 4 equal pieces",
+      "Salt and pepper",
+      "2 tablespoons vegetable oil",
+      "1 pound green beans, trimmed and cut into 2-inch lengths",
+      "1 tablespoon prepared horseradish, drained",
+      "1 tablespoon minced fresh parsley",
+      "Lemon wedges"
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "flank-steak-w-tomato-eggplant-ragu-mtn",
@@ -2942,5 +5400,693 @@
       "planning_servings": 4,
       "note": "Smaller household batch for the existing four-portion plan; not a revised NYT serving yield. Original ingredient lines and 4–6 serving source yield are retained."
     }
+  },
+  {
+    "id": "free-form-meatloaf-w-mushroom-gravy-ci",
+    "name": "Free-Form Meatloaf w/ Mushroom Gravy",
+    "source": "CI",
+    "page": 94,
+    "url": null,
+    "servings": 6,
+    "enabled": true,
+    "source_title": "Free-Form Meatloaf with Mushroom Gravy",
+    "source_yield": "Serves 6 to 8",
+    "source_ingredients": [
+      "1 cup water",
+      "½ ounce dried porcini mushrooms, rinsed",
+      "16 square saltines",
+      "10 ounces white mushrooms, trimmed",
+      "1 tablespoon vegetable oil, plus extra as needed",
+      "1 onion, chopped fine",
+      "Salt and pepper",
+      "4 garlic cloves, minced",
+      "1 pound ground pork",
+      "2 large eggs",
+      "1 tablespoon plus ¾ teaspoon Worcestershire sauce",
+      "1 pound 85 percent lean ground beef",
+      "¾ teaspoon minced fresh thyme",
+      "¼ cup all-purpose flour",
+      "2¾ cups chicken broth"
+    ],
+    "ingredients": [
+      {
+        "item": "water",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Water",
+        "source_text": "1 cup water",
+        "shopping": false
+      },
+      {
+        "item": "dried porcini mushrooms",
+        "quantity": "1/2",
+        "unit": "oz",
+        "category": "Produce",
+        "source_text": "½ ounce dried porcini mushrooms, rinsed"
+      },
+      {
+        "item": "square saltines (or 18 round)",
+        "quantity": "16",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "16 square saltines"
+      },
+      {
+        "item": "white mushrooms",
+        "quantity": "10",
+        "unit": "oz",
+        "category": "Produce",
+        "source_text": "10 ounces white mushrooms, trimmed"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon vegetable oil, plus extra as needed"
+      },
+      {
+        "item": "onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 onion, chopped fine"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "garlic",
+        "quantity": "4",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "4 garlic cloves, minced"
+      },
+      {
+        "item": "ground pork",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound ground pork"
+      },
+      {
+        "item": "large eggs",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "2 large eggs"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "quantity": "15/4",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon plus ¾ teaspoon Worcestershire sauce"
+      },
+      {
+        "item": "85 percent lean ground beef",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound 85 percent lean ground beef"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "3/4",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "¾ teaspoon minced fresh thyme"
+      },
+      {
+        "item": "all-purpose flour",
+        "quantity": "1/4",
+        "unit": "cup",
+        "category": "Bread and grains",
+        "source_text": "¼ cup all-purpose flour"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "11/4",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "2¾ cups chicken broth"
+      }
+    ],
+    "ingredients_verified": false,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0465.HEIC). Unverified: check these against the book before enabling shopping: fresh thyme (½ or ¾ tsp); all-purpose flour (¼ or ½ cup); chicken broth (2½ or 2¾ cups). Book lists 16 square or 18 round saltines. Yield range; uses the lower end (6) for conservative shopping quantities.",
+    "needs_check": [
+      "fresh thyme (½ or ¾ tsp)",
+      "all-purpose flour (¼ or ½ cup)",
+      "chicken broth (2½ or 2¾ cups)"
+    ]
+  },
+  {
+    "id": "shepherd-s-pie-ci",
+    "name": "Shepherd’s Pie",
+    "source": "CI",
+    "page": 129,
+    "url": null,
+    "servings": 4,
+    "enabled": true,
+    "source_title": "Shepherd’s Pie",
+    "source_yield": "Serves 4 to 6",
+    "source_ingredients": [
+      "2 pounds russet potatoes, peeled and cut into 1-inch pieces",
+      "Salt and pepper",
+      "½ cup milk",
+      "1 large egg",
+      "6 tablespoons unsalted butter",
+      "2 carrots, peeled and chopped",
+      "1 onion, chopped fine",
+      "1½ pounds 93 percent lean ground beef",
+      "2 tablespoons tomato paste",
+      "2 garlic cloves, minced",
+      "2 teaspoons minced fresh thyme or ½ teaspoon dried",
+      "2 tablespoons all-purpose flour",
+      "1½ cups chicken broth",
+      "2 teaspoons Worcestershire sauce",
+      "1 cup frozen peas"
+    ],
+    "ingredients": [
+      {
+        "item": "russet potatoes",
+        "quantity": "2",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "2 pounds russet potatoes, peeled and cut into 1-inch pieces"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "milk",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "½ cup milk"
+      },
+      {
+        "item": "large egg",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "1 large egg"
+      },
+      {
+        "item": "unsalted butter",
+        "quantity": "6",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "6 tablespoons unsalted butter"
+      },
+      {
+        "item": "carrots",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 carrots, peeled and chopped"
+      },
+      {
+        "item": "onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 onion, chopped fine"
+      },
+      {
+        "item": "93 percent lean ground beef",
+        "quantity": "3/2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1½ pounds 93 percent lean ground beef"
+      },
+      {
+        "item": "tomato paste",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Canned goods",
+        "source_text": "2 tablespoons tomato paste"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 garlic cloves, minced"
+      },
+      {
+        "item": "fresh thyme",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "2 teaspoons minced fresh thyme or ½ teaspoon dried"
+      },
+      {
+        "item": "all-purpose flour",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Bread and grains",
+        "source_text": "2 tablespoons all-purpose flour"
+      },
+      {
+        "item": "chicken broth",
+        "quantity": "3/2",
+        "unit": "cup",
+        "category": "Canned goods",
+        "source_text": "1½ cups chicken broth"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons Worcestershire sauce"
+      },
+      {
+        "item": "frozen peas",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Frozen vegetables",
+        "source_text": "1 cup frozen peas"
+      }
+    ],
+    "ingredients_verified": false,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0469.HEIC). Unverified: check these against the book before enabling shopping: milk (½ cup best reading); ground beef (1¼ or 1½ lb); chicken broth (1¼ or 1½ cups). Butter is 4 tablespoons melted plus 2 tablespoons. Yield range; uses the lower end (4) for conservative shopping quantities.",
+    "needs_check": [
+      "milk (½ cup best reading)",
+      "ground beef (1¼ or 1½ lb)",
+      "chicken broth (1¼ or 1½ cups)"
+    ]
+  },
+  {
+    "id": "marinated-steak-tips-w-charred-peppers-onions-ci",
+    "name": "Marinated Steak Tips w/ Charred Peppers & Onions",
+    "source": "CI",
+    "page": 133,
+    "url": null,
+    "servings": 4,
+    "enabled": true,
+    "source_title": "Marinated Steak Tips with Charred Peppers and Onions",
+    "source_yield": "Serves 4",
+    "source_ingredients": [
+      "½ cup vegetable oil",
+      "6 garlic cloves, minced",
+      "2 tablespoons Worcestershire sauce",
+      "1 teaspoon grated lemon zest plus 3 tablespoons juice",
+      "Salt and pepper",
+      "2 pounds sirloin steak tips, trimmed and cut into 1½-inch pieces",
+      "2 red bell peppers, stemmed, seeded, and cut into ½-inch pieces",
+      "1 large onion, cut into ½-inch pieces",
+      "1 tablespoon minced fresh parsley",
+      "1 tablespoon minced fresh oregano"
+    ],
+    "ingredients": [
+      {
+        "item": "vegetable oil",
+        "quantity": "1/2",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "½ cup vegetable oil"
+      },
+      {
+        "item": "garlic",
+        "quantity": "6",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "6 garlic cloves, minced"
+      },
+      {
+        "item": "Worcestershire sauce",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons Worcestershire sauce"
+      },
+      {
+        "item": "lemons (zest and juice)",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 teaspoon grated lemon zest plus 3 tablespoons juice"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "sirloin steak tips",
+        "quantity": "2",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "2 pounds sirloin steak tips, trimmed and cut into 1½-inch pieces"
+      },
+      {
+        "item": "red bell peppers",
+        "quantity": "2",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "2 red bell peppers, stemmed, seeded, and cut into ½-inch pieces"
+      },
+      {
+        "item": "large onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 large onion, cut into ½-inch pieces"
+      },
+      {
+        "item": "fresh parsley",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh parsley"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Produce",
+        "source_text": "1 tablespoon minced fresh oregano"
+      }
+    ],
+    "ingredients_verified": false,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0470.HEIC). Unverified: check these against the book before enabling shopping: vegetable oil (½ or ¾ cup; marinade amount also unclear).",
+    "needs_check": [
+      "vegetable oil (½ or ¾ cup; marinade amount also unclear)"
+    ]
+  },
+  {
+    "id": "spinach-feta-frittata-ci",
+    "name": "Spinach & Feta Frittata",
+    "source": "CI",
+    "page": 192,
+    "url": null,
+    "servings": 4,
+    "enabled": true,
+    "source_title": "Spinach and Feta Frittata",
+    "source_yield": "Serves 4 to 6",
+    "source_ingredients": [
+      "11 ounces (11 cups) baby spinach",
+      "10 large eggs",
+      "3 tablespoons half-and-half",
+      "Salt and pepper",
+      "3 ounces feta cheese, crumbled (¾ cup)",
+      "2 tablespoons vegetable oil",
+      "1 onion, chopped fine",
+      "2 garlic cloves, minced",
+      "1 teaspoon minced fresh oregano or ¼ teaspoon dried"
+    ],
+    "ingredients": [
+      {
+        "item": "baby spinach",
+        "quantity": "11",
+        "unit": "oz",
+        "category": "Produce",
+        "source_text": "11 ounces (11 cups) baby spinach"
+      },
+      {
+        "item": "large eggs",
+        "quantity": "10",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "10 large eggs"
+      },
+      {
+        "item": "half-and-half",
+        "quantity": "3",
+        "unit": "tbsp",
+        "category": "Dairy",
+        "source_text": "3 tablespoons half-and-half"
+      },
+      {
+        "item": "Salt and pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Salt and pepper"
+      },
+      {
+        "item": "feta cheese",
+        "quantity": "3",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "3 ounces feta cheese, crumbled (¾ cup)"
+      },
+      {
+        "item": "vegetable oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons vegetable oil"
+      },
+      {
+        "item": "onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 onion, chopped fine"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 garlic cloves, minced"
+      },
+      {
+        "item": "fresh oregano",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Produce",
+        "source_text": "1 teaspoon minced fresh oregano or ¼ teaspoon dried"
+      }
+    ],
+    "ingredients_verified": true,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0478.HEIC). Every quantity was legible or cross-checked against the method text. Yield range; uses the lower end (4) for conservative shopping quantities.",
+    "verified_on": "2026-12-06"
+  },
+  {
+    "id": "pork-w-kale-red-wine-toasted-garlic-mtn",
+    "name": "Pork w/ Kale, Red Wine & Toasted Garlic",
+    "source": "MTN",
+    "page": null,
+    "url": null,
+    "servings": 4,
+    "enabled": true,
+    "source_title": "Pork with Kale, Red Wine and Toasted Garlic",
+    "source_yield": "4 servings",
+    "source_ingredients": [
+      "Dried oregano",
+      "1 teaspoon red pepper flakes",
+      "Kosher salt and ground black pepper",
+      "Four 6-ounce boneless pork loin chops, each about 1 inch thick, patted dry",
+      "4 tablespoons extra-virgin olive oil, divided, plus more to serve",
+      "6 medium garlic cloves, thinly sliced",
+      "1 cup dry red wine",
+      "1 medium red onion, halved and thinly sliced",
+      "2 bunches lacinato kale, stemmed and sliced crosswise about ½ inch thick",
+      "1 tablespoon balsamic vinegar"
+    ],
+    "ingredients": [
+      {
+        "item": "Dried oregano",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Oils and spices",
+        "source_text": "Dried oregano"
+      },
+      {
+        "item": "red pepper flakes",
+        "quantity": "1",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1 teaspoon red pepper flakes"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "boneless pork loin chops (6 oz, 1 inch thick)",
+        "quantity": "4",
+        "unit": "each",
+        "category": "Meat",
+        "source_text": "Four 6-ounce boneless pork loin chops, each about 1 inch thick, patted dry"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "4",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "4 tablespoons extra-virgin olive oil, divided, plus more to serve"
+      },
+      {
+        "item": "garlic",
+        "quantity": "6",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "6 medium garlic cloves, thinly sliced"
+      },
+      {
+        "item": "dry red wine",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Oils and spices",
+        "source_text": "1 cup dry red wine"
+      },
+      {
+        "item": "medium red onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 medium red onion, halved and thinly sliced"
+      },
+      {
+        "item": "lacinato kale",
+        "quantity": "2",
+        "unit": "bunch",
+        "category": "Produce",
+        "source_text": "2 bunches lacinato kale, stemmed and sliced crosswise about ½ inch thick"
+      },
+      {
+        "item": "balsamic vinegar",
+        "quantity": "1",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "1 tablespoon balsamic vinegar"
+      }
+    ],
+    "ingredients_verified": false,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0490.HEIC). Unverified: check these against the book before enabling shopping: page number; dried oregano amount; red pepper flakes.",
+    "needs_check": [
+      "page number",
+      "dried oregano amount",
+      "red pepper flakes"
+    ]
+  },
+  {
+    "id": "green-shakshuka-mtn",
+    "name": "Green Shakshuka",
+    "source": "MTN",
+    "page": null,
+    "url": null,
+    "servings": 4,
+    "enabled": true,
+    "source_title": "Green Shakshuka",
+    "source_yield": "4 servings (not legible; assumed)",
+    "source_ingredients": [
+      "1 pound baby spinach",
+      "Kosher salt and ground black pepper",
+      "2 tablespoons extra-virgin olive oil",
+      "1 medium-large leek, white and light green parts halved lengthwise, thinly sliced, rinsed and dried",
+      "1 small yellow onion, chopped",
+      "2 medium garlic cloves, finely chopped",
+      "1 cup frozen peas",
+      "1½ teaspoons ground cumin",
+      "1½ teaspoons Aleppo pepper or 1 teaspoon hot paprika plus ¼ teaspoon cayenne pepper",
+      "3 ounces feta cheese, crumbled (¾ cup)",
+      "6 large eggs"
+    ],
+    "ingredients": [
+      {
+        "item": "baby spinach",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Produce",
+        "source_text": "1 pound baby spinach"
+      },
+      {
+        "item": "Kosher salt and ground black pepper",
+        "quantity": null,
+        "unit": "to taste",
+        "category": "Oils and spices",
+        "source_text": "Kosher salt and ground black pepper"
+      },
+      {
+        "item": "extra-virgin olive oil",
+        "quantity": "2",
+        "unit": "tbsp",
+        "category": "Oils and spices",
+        "source_text": "2 tablespoons extra-virgin olive oil"
+      },
+      {
+        "item": "medium-large leek",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 medium-large leek, white and light green parts halved lengthwise, thinly sliced, rinsed and dried"
+      },
+      {
+        "item": "small yellow onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 small yellow onion, chopped"
+      },
+      {
+        "item": "garlic",
+        "quantity": "2",
+        "unit": "clove",
+        "category": "Produce",
+        "source_text": "2 medium garlic cloves, finely chopped"
+      },
+      {
+        "item": "frozen peas",
+        "quantity": "1",
+        "unit": "cup",
+        "category": "Frozen vegetables",
+        "source_text": "1 cup frozen peas"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": "3/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1½ teaspoons ground cumin"
+      },
+      {
+        "item": "Aleppo pepper (or 1 tsp hot paprika plus ¼ tsp cayenne)",
+        "quantity": "3/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1½ teaspoons Aleppo pepper or 1 teaspoon hot paprika plus ¼ teaspoon cayenne pepper"
+      },
+      {
+        "item": "feta cheese",
+        "quantity": "3",
+        "unit": "oz",
+        "category": "Dairy",
+        "source_text": "3 ounces feta cheese, crumbled (¾ cup)"
+      },
+      {
+        "item": "large eggs",
+        "quantity": "6",
+        "unit": "each",
+        "category": "Dairy",
+        "source_text": "6 large eggs"
+      }
+    ],
+    "ingredients_verified": false,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0493.HEIC). Unverified: check these against the book before enabling shopping: page number; serving count; cumin (½ or 1½ tsp); cayenne.",
+    "needs_check": [
+      "page number",
+      "serving count",
+      "cumin (½ or 1½ tsp)",
+      "cayenne"
+    ]
   }
 ]

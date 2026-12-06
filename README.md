@@ -32,9 +32,10 @@ captures stay in ignored `.recipe-imports/`.
 
 ## Current setup
 
-- All **64 recipe sticks** from the supplied photo are in `data/recipes.json`.
+- All **64 recipe sticks** from the supplied photo are in `data/recipes.json`, plus 6 further cookbook recipes added from page photographs (71 total).
 - Defaults: **6 recipes plus Friday leftovers/takeout, 4 servings**. Change these in `data/settings.json`.
-- **18 recipes have ingredients:** 16 imported NYT recipes, Chorizo Rice, and Chicken Tortilla Soup. Seven NYT entries still need data. Weekly plans use verified recipes; random replacements prefer verified recipes too.
+- **22 recipes have verified ingredients:** 16 imported NYT recipes, Shrimp Fried Rice, Chorizo Rice, Chicken Tortilla Soup, and three Cook It in Cast Iron recipes (Steak Tips w/ Mushroom Gravy, Pork Cutlets w/ Green Beans, Spinach & Feta Frittata). Weekly plans use verified recipes; random replacements prefer verified recipes too.
+- **26 cookbook recipes have draft ingredients** transcribed from OCR of 30 page photographs (CI, TN, MTN). Their `needs_check` field lists the quantities the OCR could not resolve (mostly ¼/½/¾ fractions). Check those lines against the book, fix the quantity, remove `needs_check`, and set `ingredients_verified` to `true` to add the recipe to plans.
 - NYT = New York Times Cooking; CI = Cook’s Illustrated *Cook It in Cast Iron*; TN = Milk Street *Tuesday Nights*; MTN = Milk Street *Tuesday Nights Mediterranean*.
 - SK, EZW, Slow Cooker and W30 book titles remain unconfirmed. Source/page transcriptions should be checked against the books; the coconut sticky rice page number was unclear in the photo.
 - Recipe methods are read in the original books or linked websites. This repository stores ingredient facts and references, not copied instructions.
