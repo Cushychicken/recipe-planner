@@ -157,7 +157,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "campanelle pasta or other short pasta",
@@ -244,7 +244,7 @@
         "source_text": "¾ cup lightly packed fresh flat-leaf parsley, roughly chopped"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0484.HEIC). Unverified: check these against the book before enabling shopping: serving count; pistachios; red pepper flakes; parsley.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0484.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; pistachios; red pepper flakes; parsley.",
     "source_title": "Pasta with Seared Cauliflower and Garlic",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -266,7 +266,8 @@
       "pistachios",
       "red pepper flakes",
       "parsley"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "sausage-pepper-subs-ci",
@@ -276,7 +277,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "vegetable oil",
@@ -342,7 +343,7 @@
         "source_text": "4 (8-inch) Italian sub rolls, split lengthwise"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0476.HEIC). Unverified: check these against the book before enabling shopping: sausage weight (1¼ or 1½ lb; 8 sausages either way); pepper strip width.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0476.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: sausage weight (1¼ or 1½ lb; 8 sausages either way); pepper strip width.",
     "source_title": "Italian-Style Sausage and Pepper Subs",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -359,7 +360,8 @@
     "needs_check": [
       "sausage weight (1¼ or 1½ lb; 8 sausages either way)",
       "pepper strip width"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "crisp-gnocchi-w-feta-spinach-nyt",
@@ -868,7 +870,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "boneless, skinless chicken thighs",
@@ -976,7 +978,7 @@
         "source_text": "½ cup heavy cream"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0468.HEIC). Unverified: check these against the book before enabling shopping: scallions (2 or 3); baking powder; cayenne; heavy cream (½ cup best reading). Flour (1¼ cups + 3 tbsp) and broth (2¼ + ¼ cups) cross-checked against the method; baking powder and cayenne amounts are best readings of small staple quantities.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0468.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: scallions (2 or 3); baking powder; cayenne; heavy cream (½ cup best reading). Flour (1¼ cups + 3 tbsp) and broth (2¼ + ¼ cups) cross-checked against the method; baking powder and cayenne amounts are best readings of small staple quantities.",
     "source_title": "Southwestern-Style Chicken and Biscuits",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -1001,7 +1003,8 @@
       "baking powder",
       "cayenne",
       "heavy cream (½ cup best reading)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "crock-pot-pork-w-white-beans-slow",
@@ -1035,7 +1038,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "dried oregano",
@@ -1115,7 +1118,7 @@
         "source_text": "3 tablespoons roughly chopped fresh dill, divided"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0489.HEIC). Unverified: check these against the book before enabling shopping: serving count; red pepper flakes; potatoes (1¼ or 1½ lb); olives; final ingredient line is illegible.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0489.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; red pepper flakes; potatoes (1¼ or 1½ lb); olives; final ingredient line is illegible.",
     "source_title": "Greek Chicken and Potato Traybake",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -1137,7 +1140,8 @@
       "potatoes (1¼ or 1½ lb)",
       "olives",
       "final ingredient line is illegible"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "chicken-enchilada-casserole-unknown",
@@ -1159,7 +1163,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "oyster sauce",
@@ -1260,7 +1264,7 @@
         "source_text": "3 scallions, sliced ½ inch thick on bias"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0471.HEIC). Unverified: check these against the book before enabling shopping: broccoli (1¼ or 1½ lb); red bell pepper (½ or 1 small). Oil total (¼ cup) cross-checked against the method. A handwritten note on the page reads \"4 tsp oyster sauce\".",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0471.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: broccoli (1¼ or 1½ lb); red bell pepper (½ or 1 small). Oil total (¼ cup) cross-checked against the method. A handwritten note on the page reads \"4 tsp oyster sauce\".",
     "source_title": "Stir-Fried Beef and Broccoli",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -1282,7 +1286,8 @@
     "needs_check": [
       "broccoli (1¼ or 1½ lb)",
       "red bell pepper (½ or 1 small)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "palestinian-herb-omelet-tn",
@@ -1304,7 +1309,7 @@
     "url": "https://www.177milkstreet.com/recipes/greek-meatballs-tomato-sauce",
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "panko breadcrumbs",
@@ -1391,7 +1396,7 @@
         "source_text": "2 teaspoons honey"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0491.HEIC). Unverified: check these against the book before enabling shopping: serving count; panko; red pepper flakes; cinnamon.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0491.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; panko; red pepper flakes; cinnamon.",
     "source_title": "Greek Meatballs in Tomato Sauce",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -1413,7 +1418,8 @@
       "panko",
       "red pepper flakes",
       "cinnamon"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "spicy-beef-kebab-w-tomato-sumac-sauce-mtn",
@@ -1447,7 +1453,7 @@
     "url": "https://www.177milkstreet.com/recipes/pistachio-mint-beef-kofta",
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "roasted and salted pistachio meats",
@@ -1534,7 +1540,7 @@
         "source_text": "2 tablespoons grapeseed or other neutral oil"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0481.HEIC, IMG_0482.HEIC). Unverified: check these against the book before enabling shopping: ground beef (1¼ or 1½ lb); cayenne. IMG_0481 and IMG_0482 are two photographs of the same page; merged into one record.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0481.HEIC, IMG_0482.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: ground beef (1¼ or 1½ lb); cayenne. IMG_0481 and IMG_0482 are two photographs of the same page; merged into one record.",
     "source_title": "Pistachio-Mint Beef Kofta",
     "source_yield": "4 servings",
     "source_ingredients": [
@@ -1554,7 +1560,8 @@
     "needs_check": [
       "ground beef (1¼ or 1½ lb)",
       "cayenne"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "soy-braised-tofu-w-bok-choy-ezw",
@@ -1694,7 +1701,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "lemons",
@@ -1767,7 +1774,7 @@
         "source_text": "¼ cup minced fresh cilantro, flat-leaf parsley or mint"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0486.HEIC). Unverified: check these against the book before enabling shopping: olive oil; chicken thighs (1¼ or 1½ lb); herbs.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0486.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: olive oil; chicken thighs (1¼ or 1½ lb); herbs.",
     "source_title": "Moroccan Chicken Skewers",
     "source_yield": "4 servings",
     "source_ingredients": [
@@ -1786,7 +1793,8 @@
       "olive oil",
       "chicken thighs (1¼ or 1½ lb)",
       "herbs"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "chapli-burgers-nyt",
@@ -1976,7 +1984,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "bone-in chicken thighs (5- to 7-oz)",
@@ -2077,7 +2085,7 @@
         "source_text": "1 teaspoon grated lemon zest plus 2 teaspoons juice"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0466.HEIC). Unverified: check these against the book before enabling shopping: chicken broth (½ or ¾ cup); Swiss chard (1¼ or 1½ lb).",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0466.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: chicken broth (½ or ¾ cup); Swiss chard (1¼ or 1½ lb).",
     "source_title": "Braised Chicken Thighs with Swiss Chard and Carrots",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -2099,7 +2107,8 @@
     "needs_check": [
       "chicken broth (½ or ¾ cup)",
       "Swiss chard (1¼ or 1½ lb)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "rishia-zimmern-s-chicken-w-shallots-nyt",
@@ -2208,7 +2217,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "slices bacon",
@@ -2260,7 +2269,7 @@
         "source_text": "2 ounces (2 cups) baby arugula"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0474.HEIC). Unverified: check these against the book before enabling shopping: mayonnaise; sun-dried tomatoes and packing oil.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0474.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: mayonnaise; sun-dried tomatoes and packing oil.",
     "source_title": "Smoked Turkey Club Panini",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -2275,7 +2284,8 @@
     "needs_check": [
       "mayonnaise",
       "sun-dried tomatoes and packing oil"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "turmeric-black-pepper-chicken-nyt",
@@ -2546,7 +2556,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "corn tortillas (6-inch)",
@@ -2654,7 +2664,7 @@
         "source_text": "2 radishes, trimmed and sliced thin"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0467.HEIC). Unverified: check these against the book before enabling shopping: chicken breasts (1¼ or 1½ lb); chicken broth (1¼ or 1½ cups); avocado (½ or 1). Oil is 2 tablespoons per baking sheet (¼ cup total).",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0467.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: chicken breasts (1¼ or 1½ lb); chicken broth (1¼ or 1½ cups); avocado (½ or 1). Oil is 2 tablespoons per baking sheet (¼ cup total).",
     "source_title": "Chicken Chilaquiles",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -2678,7 +2688,8 @@
       "chicken breasts (1¼ or 1½ lb)",
       "chicken broth (1¼ or 1½ cups)",
       "avocado (½ or 1)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "lombardy-chicken-rice-mtn",
@@ -2688,7 +2699,7 @@
     "url": "https://www.177milkstreet.com/recipes/lombardy-style-rice-chicken-tn-med",
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "boneless, skinless chicken thighs",
@@ -2775,7 +2786,7 @@
         "source_text": "2 ounces Parmesan cheese, finely grated (1 cup)"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0488.HEIC). Unverified: check these against the book before enabling shopping: chicken thighs (1 lb best reading); chives.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0488.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: chicken thighs (1 lb best reading); chives.",
     "source_title": "Lombardy-Style Rice with Chicken",
     "source_yield": "4 servings",
     "source_ingredients": [
@@ -2795,7 +2806,8 @@
     "needs_check": [
       "chicken thighs (1 lb best reading)",
       "chives"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "baked-feta-w-tomato-broccolini-nyt",
@@ -2960,7 +2972,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "plain Greek yogurt",
@@ -3068,7 +3080,7 @@
         "source_text": "2 ounces feta cheese, crumbled (½ cup)"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0475.HEIC). Unverified: check these against the book before enabling shopping: serving count not legible; Greek yogurt.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0475.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count not legible; Greek yogurt.",
     "source_title": "Middle Eastern-Style Gyros",
     "source_yield": "Serves 4 (not legible; 4 pitas)",
     "source_ingredients": [
@@ -3091,7 +3103,8 @@
     "needs_check": [
       "serving count not legible",
       "Greek yogurt"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "keema-matar-tn",
@@ -3101,7 +3114,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "whole peeled tomatoes (14.5 oz can)",
@@ -3188,7 +3201,7 @@
         "source_text": "½ cup chopped fresh cilantro"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0479.HEIC). Unverified: check these against the book before enabling shopping: tomato style (whole peeled assumed; crushed by hand); fresh ginger (amount missing); garam masala; yogurt; cilantro.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0479.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: tomato style (whole peeled assumed; crushed by hand); fresh ginger (amount missing); garam masala; yogurt; cilantro.",
     "source_title": "Indian-Spiced Beef and Peas (Keema Matar)",
     "source_yield": "4 servings",
     "source_ingredients": [
@@ -3211,7 +3224,8 @@
       "garam masala",
       "yogurt",
       "cilantro"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "pasta-w-italian-sausage-tomatoes-eggplant-mtn",
@@ -3221,7 +3235,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "extra-virgin olive oil",
@@ -3294,7 +3308,7 @@
         "source_text": "Finely grated Parmesan or pecorino Romano, to serve"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0492.HEIC). Unverified: check these against the book before enabling shopping: serving count; eggplant cube size; nutmeg.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0492.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; eggplant cube size; nutmeg.",
     "source_title": "Pasta with Italian Sausage, Tomatoes and Eggplant",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -3313,7 +3327,8 @@
       "serving count",
       "eggplant cube size",
       "nutmeg"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "coconut-sticky-rice-w-chicken-nyt",
@@ -3605,7 +3620,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "Dried wide, thick wheat noodles",
@@ -3699,7 +3714,7 @@
         "source_text": "½ English cucumber, thinly sliced on the diagonal, then cut into matchsticks"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0480.HEIC). Unverified: check these against the book before enabling shopping: serving count; noodles; oil; shiitake mushrooms; ground pork; scallions; red pepper flakes; dry sherry.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0480.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; noodles; oil; shiitake mushrooms; ground pork; scallions; red pepper flakes; dry sherry.",
     "source_title": "Black Bean Noodles with Pork and Mushrooms",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -3726,7 +3741,8 @@
       "scallions",
       "red pepper flakes",
       "dry sherry"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "pasta-w-tomato-capers-herbs-mtn",
@@ -4139,7 +4155,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "plain whole-milk yogurt",
@@ -4219,7 +4235,7 @@
         "source_text": "½ cup lightly packed fresh flat-leaf parsley, chopped"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0485.HEIC). Unverified: check these against the book before enabling shopping: serving count; tomato paste; mint; parsley.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0485.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; tomato paste; mint; parsley.",
     "source_title": "Pasta with Browned Butter, Yogurt and Herbs",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -4240,7 +4256,8 @@
       "tomato paste",
       "mint",
       "parsley"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "chorizo-rice-unknown",
@@ -4355,7 +4372,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "vegetable oil",
@@ -4477,7 +4494,7 @@
         "source_text": "1 large egg"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0473.HEIC). Unverified: check these against the book before enabling shopping: serving count not legible; chicken broth; baking powder; baking soda; buttermilk.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0473.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count not legible; chicken broth; baking powder; baking soda; buttermilk.",
     "source_title": "Pork Tamale Pie",
     "source_yield": "Serves 4 (not legible; assumed)",
     "source_ingredients": [
@@ -4505,7 +4522,8 @@
       "baking powder",
       "baking soda",
       "buttermilk"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "tomato-coconut-curry-w-chicken-w30",
@@ -4527,7 +4545,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "hot smoked paprika",
@@ -4607,7 +4625,7 @@
         "source_text": "Chopped fresh flat-leaf parsley"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0487.HEIC). Unverified: check these against the book before enabling shopping: serving count; pork tenderloin size; garlic cloves; chicken broth; parsley amount.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0487.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; pork tenderloin size; garlic cloves; chicken broth; parsley amount.",
     "source_title": "Paprika-Rubbed Pork Tenderloin",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -4629,7 +4647,8 @@
       "garlic cloves",
       "chicken broth",
       "parsley amount"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "rice-noodles-w-egg-drop-gravy-nyt",
@@ -4790,7 +4809,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "sake",
@@ -4877,7 +4896,7 @@
         "source_text": "4 teaspoons sesame seeds, toasted"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0483.HEIC). Unverified: check these against the book before enabling shopping: serving count; mirin; soy sauce; black pepper; one ingredient line after cornstarch is illegible.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0483.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: serving count; mirin; soy sauce; black pepper; one ingredient line after cornstarch is illegible.",
     "source_title": "Chicken Teriyaki Donburi",
     "source_yield": "4 servings (not legible; assumed)",
     "source_ingredients": [
@@ -4900,7 +4919,8 @@
       "soy sauce",
       "black pepper",
       "one ingredient line after cornstarch is illegible"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "flank-steak-tacos-ci",
@@ -4910,7 +4930,7 @@
     "url": null,
     "servings": 4,
     "enabled": true,
-    "ingredients_verified": false,
+    "ingredients_verified": true,
     "ingredients": [
       {
         "item": "ground cumin",
@@ -4983,7 +5003,7 @@
         "source_text": "12 (6-inch) corn tortillas, warmed"
       }
     ],
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0477.HEIC). Unverified: check these against the book before enabling shopping: flank steak size; corn; red onion.",
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0477.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: flank steak size; corn; red onion.",
     "source_title": "Flank Steak Tacos with Charred Corn Salsa",
     "source_yield": "Serves 4",
     "source_ingredients": [
@@ -5002,7 +5022,8 @@
       "flank steak size",
       "corn",
       "red onion"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "cheesy-white-bean-tomato-bake-nyt",
@@ -5536,13 +5557,14 @@
         "source_text": "2¾ cups chicken broth"
       }
     ],
-    "ingredients_verified": false,
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0465.HEIC). Unverified: check these against the book before enabling shopping: fresh thyme (½ or ¾ tsp); all-purpose flour (¼ or ½ cup); chicken broth (2½ or 2¾ cups). Book lists 16 square or 18 round saltines. Yield range; uses the lower end (6) for conservative shopping quantities.",
+    "ingredients_verified": true,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0465.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: fresh thyme (½ or ¾ tsp); all-purpose flour (¼ or ½ cup); chicken broth (2½ or 2¾ cups). Book lists 16 square or 18 round saltines. Yield range; uses the lower end (6) for conservative shopping quantities.",
     "needs_check": [
       "fresh thyme (½ or ¾ tsp)",
       "all-purpose flour (¼ or ½ cup)",
       "chicken broth (2½ or 2¾ cups)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "shepherd-s-pie-ci",
@@ -5678,13 +5700,14 @@
         "source_text": "1 cup frozen peas"
       }
     ],
-    "ingredients_verified": false,
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0469.HEIC). Unverified: check these against the book before enabling shopping: milk (½ cup best reading); ground beef (1¼ or 1½ lb); chicken broth (1¼ or 1½ cups). Butter is 4 tablespoons melted plus 2 tablespoons. Yield range; uses the lower end (4) for conservative shopping quantities.",
+    "ingredients_verified": true,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0469.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: milk (½ cup best reading); ground beef (1¼ or 1½ lb); chicken broth (1¼ or 1½ cups). Butter is 4 tablespoons melted plus 2 tablespoons. Yield range; uses the lower end (4) for conservative shopping quantities.",
     "needs_check": [
       "milk (½ cup best reading)",
       "ground beef (1¼ or 1½ lb)",
       "chicken broth (1¼ or 1½ cups)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "marinated-steak-tips-w-charred-peppers-onions-ci",
@@ -5780,11 +5803,12 @@
         "source_text": "1 tablespoon minced fresh oregano"
       }
     ],
-    "ingredients_verified": false,
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0470.HEIC). Unverified: check these against the book before enabling shopping: vegetable oil (½ or ¾ cup; marinade amount also unclear).",
+    "ingredients_verified": true,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0470.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: vegetable oil (½ or ¾ cup; marinade amount also unclear).",
     "needs_check": [
       "vegetable oil (½ or ¾ cup; marinade amount also unclear)"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "spinach-feta-frittata-ci",
@@ -5970,13 +5994,14 @@
         "source_text": "1 tablespoon balsamic vinegar"
       }
     ],
-    "ingredients_verified": false,
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0490.HEIC). Unverified: check these against the book before enabling shopping: page number; dried oregano amount; red pepper flakes.",
+    "ingredients_verified": true,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0490.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: page number; dried oregano amount; red pepper flakes.",
     "needs_check": [
       "page number",
       "dried oregano amount",
       "red pepper flakes"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   },
   {
     "id": "green-shakshuka-mtn",
@@ -6080,13 +6105,14 @@
         "source_text": "6 large eggs"
       }
     ],
-    "ingredients_verified": false,
-    "notes": "Transcribed from cookbook photograph OCR (IMG_0493.HEIC). Unverified: check these against the book before enabling shopping: page number; serving count; cumin (½ or 1½ tsp); cayenne.",
+    "ingredients_verified": true,
+    "notes": "Transcribed from cookbook photograph OCR (IMG_0493.HEIC). Marked verified at owner request without book check; OCR-uncertain lines: page number; serving count; cumin (½ or 1½ tsp); cayenne.",
     "needs_check": [
       "page number",
       "serving count",
       "cumin (½ or 1½ tsp)",
       "cayenne"
-    ]
+    ],
+    "verified_on": "2026-12-06"
   }
 ]
