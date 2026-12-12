@@ -1,0 +1,1334 @@
+{
+  "week_start": "2026-12-13",
+  "servings": 4,
+  "draft": false,
+  "meals": [
+    {
+      "day": "2026-12-13",
+      "kind": "recipe",
+      "recipe_id": "moroccan-chicken-skewers-tn",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Meat",
+          "item": "boneless, skinless chicken thighs",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "extra-virgin olive oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "ground coriander",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "ground cumin",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "honey",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "kosher salt and ground black pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh cilantro, flat-leaf parsley or mint",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh ginger",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lemons",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Moroccan Chicken Skewers"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-14",
+      "kind": "recipe",
+      "recipe_id": "chilaquiles-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "corn tortillas (6-inch)",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "16",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Canned goods",
+          "item": "chicken broth",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "72",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Canned goods",
+          "item": "peeled tomatoes (28-oz)",
+          "unit": "can",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "queso fresco",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "4",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "boneless, skinless chicken breasts",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "dried guajillo chiles",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "5",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "salt",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "vegetable oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "avocado",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1/2",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh cilantro (8 sprigs plus 2 tbsp minced)",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "jalapeño chile",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "onion",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "48",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "poblano chile",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "radishes",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Chilaquiles"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-15",
+      "kind": "recipe",
+      "recipe_id": "smoked-turkey-panini-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "slices crusty bread (1/2-inch-thick)",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "8",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        },
+        {
+          "category": "Canned goods",
+          "item": "oil-packed sun-dried tomatoes (plus ¼ cup packing oil)",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "thinly sliced swiss cheese",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "8",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "slices bacon",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "8",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "thinly sliced smoked turkey",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "8",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "mayonnaise",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "baby arugula",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Smoked Turkey Panini"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-16",
+      "kind": "recipe",
+      "recipe_id": "pasta-w-brown-butter-yogurt-herbs-tn",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "campanelle or other short pasta",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Canned goods",
+          "item": "tomato paste",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "plain whole-milk yogurt",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "18",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "salted butter",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "kosher salt and ground black pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "sumac",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh oregano",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "4",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lemon (zest)",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lightly packed fresh flat-leaf parsley",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lightly packed fresh mint",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Pasta w/ Brown Butter, Yogurt, Herbs"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-17",
+      "kind": "recipe",
+      "recipe_id": "chicken-biscuits-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "all-purpose flour",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "69",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Bread and grains",
+          "item": "baking powder",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3/2",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Canned goods",
+          "item": "chicken broth",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "120",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "heavy cream",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "sharp cheddar cheese",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Frozen vegetables",
+          "item": "frozen corn",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "48",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "boneless, skinless chicken thighs",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "32",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "cayenne pepper",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "1/8",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "salt and pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "vegetable oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "celery ribs",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh thyme",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "onion",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "red bell pepper",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "scallions",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Chicken & Biscuits"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2026-12-18",
+      "kind": "leftovers",
+      "recipe_id": null,
+      "ingredients_verified": true,
+      "shopping": []
+    },
+    {
+      "day": "2026-12-19",
+      "kind": "recipe",
+      "recipe_id": "marinated-steak-tips-w-charred-peppers-onions-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Meat",
+          "item": "sirloin steak tips",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "32",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "salt and pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "vegetable oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "worcestershire sauce",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh oregano",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh parsley",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "large onion",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lemons (zest and juice)",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "red bell peppers",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Marinated Steak Tips w/ Charred Peppers & Onions"
+          ]
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "category": "Bread and grains",
+      "item": "all-purpose flour",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "69",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "baking powder",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3/2",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "campanelle or other short pasta",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "corn tortillas (6-inch)",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "16",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "slices crusty bread (1/2-inch-thick)",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "8",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Canned goods",
+      "item": "chicken broth",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "192",
+      "recipes": [
+        "Chicken & Biscuits",
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Canned goods",
+      "item": "oil-packed sun-dried tomatoes (plus ¼ cup packing oil)",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Canned goods",
+      "item": "peeled tomatoes (28-oz)",
+      "unit": "can",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Canned goods",
+      "item": "tomato paste",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "heavy cream",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "plain whole-milk yogurt",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "18",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "queso fresco",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "4",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "salted butter",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "sharp cheddar cheese",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "thinly sliced swiss cheese",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "8",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Frozen vegetables",
+      "item": "frozen corn",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "48",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "boneless, skinless chicken breasts",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "boneless, skinless chicken thighs",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "56",
+      "recipes": [
+        "Chicken & Biscuits",
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "sirloin steak tips",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "32",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "slices bacon",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "8",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "thinly sliced smoked turkey",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "8",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "cayenne pepper",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "1/8",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "dried guajillo chiles",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "5",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "extra-virgin olive oil",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "ground coriander",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "ground cumin",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "honey",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "9",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "kosher salt and ground black pepper",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Moroccan Chicken Skewers",
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "mayonnaise",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "salt",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "salt and pepper",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Chicken & Biscuits",
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "sumac",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "vegetable oil",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "45",
+      "recipes": [
+        "Chicken & Biscuits",
+        "Chilaquiles",
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "worcestershire sauce",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "6",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "avocado",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1/2",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "baby arugula",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Smoked Turkey Panini"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "celery ribs",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh cilantro (8 sprigs plus 2 tbsp minced)",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh cilantro, flat-leaf parsley or mint",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh ginger",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh oregano",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions",
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh parsley",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh thyme",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "garlic",
+      "unit": "clove",
+      "pantry": false,
+      "quantity": "15",
+      "recipes": [
+        "Chilaquiles",
+        "Marinated Steak Tips w/ Charred Peppers & Onions",
+        "Moroccan Chicken Skewers",
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "jalapeño chile",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "large onion",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lemon (zest)",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lemons",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Moroccan Chicken Skewers"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lemons (zest and juice)",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lightly packed fresh flat-leaf parsley",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lightly packed fresh mint",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Pasta w/ Brown Butter, Yogurt, Herbs"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "onion",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "onion",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "48",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "poblano chile",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "radishes",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Chilaquiles"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "red bell pepper",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "red bell peppers",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Marinated Steak Tips w/ Charred Peppers & Onions"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "scallions",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Chicken & Biscuits"
+      ]
+    }
+  ]
+}
