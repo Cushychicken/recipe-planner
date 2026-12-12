@@ -1,6 +1,6 @@
 # Weekly dinner planner
 
-Generates a Sunday–Saturday dinner plan, printable shopping checklist, PDF, and dated archive from your recipe collection. Runs **Friday at 11 PM America/New_York**, with daylight saving time handled by GitHub’s timezone-aware schedule. GitHub may start scheduled jobs late; this is a scheduled publication, not a real-time guarantee.
+Generates a Sunday–Saturday dinner plan, printable shopping checklist, PDF, and dated archive from your recipe collection. GitHub Actions is scheduled for **Friday at 11 PM Eastern**, with a backup at **11:17 PM** and automatic daylight saving time adjustment. Both runs target the same Sunday. GitHub may start scheduled jobs late.
 
 ## Add recipes in one command
 
@@ -82,7 +82,9 @@ Expected site: https://cushychicken.github.io/recipe-planner/
 
 If deployment reports that Pages is not enabled, open [Settings → Pages](https://github.com/Cushychicken/recipe-planner/settings/pages) and choose **GitHub Actions** as the build source. Then rerun the failed workflow. Print sheets remain downloadable from the successful build job even if Pages setup is pending.
 
-The action also runs when recipe data or planner code changes, and can be run manually from [Actions](https://github.com/Cushychicken/recipe-planner/actions/workflows/weekly-plan.yml). An existing ready week keeps its dinner choices on reruns. Each weekly JSON records the shopping quantities for that week. Archive pages and PDFs remain available.
+To publish early, click **Plan upcoming week** on the planner, then **Run workflow** on GitHub with the `main` branch selected. Use a GitHub account with write access. A manual run targets the next Sunday in Eastern time, including when you start it on a Sunday. Re-running a job uses the original trigger time, and a ready plan keeps its dinner choices. Refresh the planner after GitHub reports that deployment succeeded.
+
+The action also runs when recipe data or planner code changes. Each weekly JSON records the shopping quantities for that week. Archive pages and PDFs remain available.
 
 ## Add ingredient data once
 
@@ -118,7 +120,7 @@ python scripts/planner.py --week 2026-11-08
 python scripts/planner.py --require-ready
 ```
 
-`--week` must be a Sunday. Without it, Friday or Saturday targets the following Sunday; Sunday reruns target the current Sunday. `--require-ready` fails instead of emitting a draft.
+`--week` must be a Sunday. By default, local runs and push-triggered builds target the next Sunday, including today if it is Sunday. `--require-ready` fails instead of emitting a draft.
 
 Selection is deterministic for each week, avoids the previous four weeks when the verified pool is large enough, and relaxes that avoidance when necessary rather than failing. A small verified pool will repeat recipes more often.
 

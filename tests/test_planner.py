@@ -33,6 +33,24 @@ class PlannerTests(unittest.TestCase):
                         date.fromisoformat(sunday),
                     )
 
+    def test_manual_trigger_targets_next_sunday_in_eastern_time(self):
+        zone = ZoneInfo('America/New_York')
+        for utc_time, sunday in [
+            ('2026-12-13T04:59:00+00:00', date(2026, 12, 13)),
+            ('2026-12-13T05:00:00+00:00', date(2026, 12, 20)),
+            ('2026-12-16T16:00:00+00:00', date(2026, 12, 20)),
+        ]:
+            with self.subTest(utc_time=utc_time):
+                now = datetime.fromisoformat(utc_time).astimezone(zone)
+                self.assertEqual(week_start(now, 'workflow_dispatch'), sunday)
+
+    def test_scheduled_run_keeps_fridays_target_through_a_delay(self):
+        zone = ZoneInfo('America/New_York')
+        for local_time in ('2026-12-11T23:00', '2026-12-11T23:17', '2026-12-14T08:00'):
+            with self.subTest(local_time=local_time):
+                now = datetime.fromisoformat(local_time).replace(tzinfo=zone)
+                self.assertEqual(week_start(now, 'schedule'), date(2026, 12, 13))
+
     def test_deterministic_and_no_repeats_for_four_weeks(self):
         history=[]
         for start in [date(2026,11,d) for d in (1,8,15,22,29)]:
@@ -108,6 +126,8 @@ class PlannerTests(unittest.TestCase):
         html=render_html(plan,self.recipes,{'TN':{'name':'Tuesday Nights'}},[])
         version=sha256((ROOT/'scripts/planner-client.js').read_bytes()).hexdigest()[:12]
         self.assertIn(f'src="planner.js?v={version}"',html)
+        self.assertIn('href="https://github.com/Cushychicken/recipe-planner/actions/workflows/weekly-plan.yml"', html)
+        self.assertIn('>Plan upcoming week</a>', html)
         self.assertIn('class="ingredient"',html)
         self.assertNotIn('<input',html)
         self.assertNotIn('<h3',html)
