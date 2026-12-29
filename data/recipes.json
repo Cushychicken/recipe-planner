@@ -6114,5 +6114,111 @@
       "cayenne"
     ],
     "verified_on": "2026-12-06"
+  },
+  {
+    "id": "easy-burritos-nyt",
+    "name": "Easy Burritos",
+    "source": "NYT",
+    "page": null,
+    "url": null,
+    "servings": 6,
+    "enabled": true,
+    "ingredients_verified": true,
+    "ingredients": [
+      {
+        "item": "ground beef",
+        "quantity": "1",
+        "unit": "lb",
+        "category": "Meat",
+        "source_text": "1 pound ground beef"
+      },
+      {
+        "item": "yellow or white onion",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 medium yellow or white onion, finely chopped"
+      },
+      {
+        "item": "ground cumin",
+        "quantity": "3/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "1½ teaspoons ground cumin"
+      },
+      {
+        "item": "smoked paprika or chipotle or ancho chile powder",
+        "quantity": "1/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "½ teaspoon smoked paprika, or chipotle or ancho chile powder"
+      },
+      {
+        "item": "dried oregano",
+        "quantity": "1/2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "½ teaspoon dried oregano"
+      },
+      {
+        "item": "black or pinto beans (15-oz)",
+        "quantity": "1",
+        "unit": "can",
+        "category": "Canned goods",
+        "source_text": "1 (15-ounce) can black or pinto beans"
+      },
+      {
+        "item": "tomato",
+        "quantity": "1",
+        "unit": "each",
+        "category": "Produce",
+        "source_text": "1 large tomato, coarsely chopped"
+      },
+      {
+        "item": "lime juice or apple cider vinegar",
+        "quantity": "2",
+        "unit": "tsp",
+        "category": "Oils and spices",
+        "source_text": "2 teaspoons lime juice, or apple cider vinegar"
+      },
+      {
+        "item": "hot sauce",
+        "quantity": null,
+        "unit": "as needed",
+        "category": "Oils and spices",
+        "source_text": "Hot sauce, for drizzling (optional)"
+      },
+      {
+        "item": "flour tortillas (10-inch)",
+        "quantity": "6",
+        "unit": "each",
+        "category": "Bread and grains",
+        "source_text": "6 burrito-size (about 10-inch) flour tortillas"
+      },
+      {
+        "item": "shredded Monterey Jack or Mexican blend cheese",
+        "quantity": "2",
+        "unit": "cup",
+        "category": "Dairy",
+        "source_text": "2 cups (8 ounces) shredded Monterey Jack or Mexican blend cheese"
+      }
+    ],
+    "notes": "Transcribed from user-provided recipe screenshot. Salt and black pepper are called for to taste in the preparation. Source URL not supplied.",
+    "source_title": "Easy Burritos",
+    "source_yield": "6 burritos",
+    "source_ingredients": [
+      "1 pound ground beef",
+      "1 medium yellow or white onion, finely chopped",
+      "1½ teaspoons ground cumin",
+      "½ teaspoon smoked paprika, or chipotle or ancho chile powder",
+      "½ teaspoon dried oregano",
+      "1 (15-ounce) can black or pinto beans",
+      "1 large tomato, coarsely chopped",
+      "2 teaspoons lime juice, or apple cider vinegar",
+      "Hot sauce, for drizzling (optional)",
+      "6 burrito-size (about 10-inch) flour tortillas",
+      "2 cups (8 ounces) shredded Monterey Jack or Mexican blend cheese"
+    ],
+    "verified_on": "2026-12-29"
   }
 ]
