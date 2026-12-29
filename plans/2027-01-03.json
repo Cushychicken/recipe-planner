@@ -1,0 +1,1378 @@
+{
+  "week_start": "2027-01-03",
+  "servings": 4,
+  "draft": false,
+  "meals": [
+    {
+      "day": "2027-01-03",
+      "kind": "recipe",
+      "recipe_id": "gyros-at-home-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "pita breads (8-inch)",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "4",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "feta cheese",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "plain greek yogurt",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "ground lamb",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "16",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "ground cumin",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "salt and pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "vegetable oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "cucumber",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1/2",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh mint or dill",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh oregano",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "large tomato",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lemon juice",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "onion",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1/2",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "shredded lettuce",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "96",
+          "recipes": [
+            "Gyros at Home"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2027-01-04",
+      "kind": "recipe",
+      "recipe_id": "spinach-feta-frittata-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Dairy",
+          "item": "feta cheese",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "half-and-half",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "large eggs",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "10",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "salt and pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "vegetable oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "baby spinach",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "11",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh oregano",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "onion",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Spinach & Feta Frittata"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2027-01-05",
+      "kind": "recipe",
+      "recipe_id": "black-bean-noodles-w-pork-mushrooms-tn",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "dried wide, thick wheat noodles",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "ground pork",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "black bean garlic sauce",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "dry sherry",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "grapeseed or other neutral oil",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "hoisin sauce",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "low-sodium soy sauce",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "red pepper flakes",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "unseasoned rice vinegar",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "7",
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "english cucumber",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1/2",
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh shiitake mushrooms",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "4",
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "scallions",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Black Bean Noodles w/ Pork & Mushrooms"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2027-01-06",
+      "kind": "recipe",
+      "recipe_id": "greek-meatballs-in-tomato-sauce-mtn",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "panko breadcrumbs",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Canned goods",
+          "item": "crushed tomatoes (28 oz can)",
+          "unit": "can",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Dairy",
+          "item": "large egg",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "1",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "ground pork",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "16",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "extra-virgin olive oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "ground cinnamon",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "1/2",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "ground cumin",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "honey",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "kosher salt and ground black pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "red pepper flakes",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3/4",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh oregano",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Greek Meatballs in Tomato Sauce"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2027-01-07",
+      "kind": "recipe",
+      "recipe_id": "pork-cutlets-w-green-beans-ci",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Dairy",
+          "item": "unsalted butter",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "12",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "pork tenderloins (1-lb)",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "prepared horseradish",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "salt and pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "vegetable oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh chives",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh parsley",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh thyme",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "clove",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "green beans",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "16",
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lemon wedges",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Pork Cutlets w/ Green Beans"
+          ]
+        }
+      ]
+    },
+    {
+      "day": "2027-01-08",
+      "kind": "leftovers",
+      "recipe_id": null,
+      "ingredients_verified": true,
+      "shopping": []
+    },
+    {
+      "day": "2027-01-09",
+      "kind": "recipe",
+      "recipe_id": "sheet-pan-scallion-chicken-w-bok-choy-nyt",
+      "ingredients_verified": true,
+      "shopping": [
+        {
+          "category": "Bread and grains",
+          "item": "steamed rice or mashed potatoes",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Meat",
+          "item": "bone-in, skin-on chicken thighs",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "8",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "dijon mustard",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "kosher salt and freshly ground black pepper",
+          "unit": "to taste",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "safflower or canola oil",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "turbinado or brown sugar",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "2",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Oils and spices",
+          "item": "white miso paste",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "3",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "baby bok choy",
+          "unit": "oz",
+          "pantry": false,
+          "quantity": "24",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "fresh ginger",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "9",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "garlic",
+          "unit": "tsp",
+          "pantry": false,
+          "quantity": "6",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "lemon wedges",
+          "unit": "as needed",
+          "pantry": false,
+          "quantity": null,
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        },
+        {
+          "category": "Produce",
+          "item": "scallions",
+          "unit": "each",
+          "pantry": false,
+          "quantity": "4",
+          "recipes": [
+            "Sheet Pan Scallion Chicken w/ Bok Choy"
+          ]
+        }
+      ]
+    }
+  ],
+  "shopping": [
+    {
+      "category": "Bread and grains",
+      "item": "dried wide, thick wheat noodles",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "panko breadcrumbs",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "pita breads (8-inch)",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "4",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Bread and grains",
+      "item": "steamed rice or mashed potatoes",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Canned goods",
+      "item": "crushed tomatoes (28 oz can)",
+      "unit": "can",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "feta cheese",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "5",
+      "recipes": [
+        "Gyros at Home",
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "half-and-half",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "9",
+      "recipes": [
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "large egg",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "large eggs",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "10",
+      "recipes": [
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "plain greek yogurt",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Dairy",
+      "item": "unsalted butter",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "12",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "bone-in, skin-on chicken thighs",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "8",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "ground lamb",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "16",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "ground pork",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "ground pork",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "16",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Meat",
+      "item": "pork tenderloins (1-lb)",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "black bean garlic sauce",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "9",
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "dijon mustard",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "9",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "dry sherry",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "extra-virgin olive oil",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "6",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "grapeseed or other neutral oil",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "ground cinnamon",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "1/2",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "ground cumin",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce",
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "hoisin sauce",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "honey",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "kosher salt and freshly ground black pepper",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "kosher salt and ground black pepper",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "low-sodium soy sauce",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "prepared horseradish",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "red pepper flakes",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "red pepper flakes",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3/4",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "safflower or canola oil",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "salt and pepper",
+      "unit": "to taste",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Gyros at Home",
+        "Pork Cutlets w/ Green Beans",
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "turbinado or brown sugar",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "unseasoned rice vinegar",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "7",
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "vegetable oil",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "13",
+      "recipes": [
+        "Gyros at Home",
+        "Pork Cutlets w/ Green Beans",
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Oils and spices",
+      "item": "white miso paste",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "baby bok choy",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "24",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "baby spinach",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "11",
+      "recipes": [
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "cucumber",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1/2",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "english cucumber",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1/2",
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh chives",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh ginger",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "9",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh mint or dill",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh oregano",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "10",
+      "recipes": [
+        "Greek Meatballs in Tomato Sauce",
+        "Gyros at Home",
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh parsley",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "3",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh shiitake mushrooms",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "fresh thyme",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "2",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "garlic",
+      "unit": "clove",
+      "pantry": false,
+      "quantity": "15",
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms",
+        "Greek Meatballs in Tomato Sauce",
+        "Gyros at Home",
+        "Pork Cutlets w/ Green Beans",
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "garlic",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "6",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "green beans",
+      "unit": "oz",
+      "pantry": false,
+      "quantity": "16",
+      "recipes": [
+        "Pork Cutlets w/ Green Beans"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "large tomato",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "1",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lemon juice",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "6",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "lemon wedges",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Pork Cutlets w/ Green Beans",
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "onion",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "3/2",
+      "recipes": [
+        "Gyros at Home",
+        "Spinach & Feta Frittata"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "scallions",
+      "unit": "as needed",
+      "pantry": false,
+      "quantity": null,
+      "recipes": [
+        "Black Bean Noodles w/ Pork & Mushrooms"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "scallions",
+      "unit": "each",
+      "pantry": false,
+      "quantity": "4",
+      "recipes": [
+        "Sheet Pan Scallion Chicken w/ Bok Choy"
+      ]
+    },
+    {
+      "category": "Produce",
+      "item": "shredded lettuce",
+      "unit": "tsp",
+      "pantry": false,
+      "quantity": "96",
+      "recipes": [
+        "Gyros at Home"
+      ]
+    }
+  ]
+}
